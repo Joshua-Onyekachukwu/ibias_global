@@ -1,0 +1,51 @@
+{
+  "generated_at": "2025-10-21T15:00:18.916Z",
+  "total_files": 9,
+  "files": [
+    {
+      "name": "customers.csv",
+      "records": 5000,
+      "size_kb": 652
+    },
+    {
+      "name": "products.csv",
+      "records": 500,
+      "size_kb": 69
+    },
+    {
+      "name": "orders.csv",
+      "records": 10000,
+      "size_kb": 1064
+    },
+    {
+      "name": "order_items.csv",
+      "records": 30036,
+      "size_kb": 1498
+    },
+    {
+      "name": "marketing_campaigns.csv",
+      "records": 50,
+      "size_kb": 5
+    },
+    {
+      "name": "suppliers.csv",
+      "records": 25,
+      "size_kb": 3
+    },
+    {
+      "name": "financial_records.csv",
+      "records": 1000,
+      "size_kb": 88
+    },
+    {
+      "name": "inventory_movements.csv",
+      "records": 2000,
+      "size_kb": 243
+    },
+    {
+      "name": "daily_metrics.csv",
+      "records": 1096,
+      "size_kb": 53
+    }
+  ]
+}

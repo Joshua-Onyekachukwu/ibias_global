@@ -1,0 +1,26 @@
+id,name,contact_person,email,phone,address,city,country,payment_terms,rating,is_active
+1,TechSupply Co 1,John Garcia,supplier1@business.com,+14373257474,2329 Industrial Blvd,San Diego,USA,Net 60,4.4,true
+2,TechSupply Co 2,Jane Miller,supplier2@business.com,+17631117048,1120 Industrial Blvd,Houston,USA,Net 60,3.1,true
+3,Component Central 3,William Smith,supplier3@business.com,+19838965651,9276 Industrial Blvd,New York,USA,COD,3.4,true
+4,Component Central 4,William Johnson,supplier4@business.com,+11069604144,467 Industrial Blvd,Phoenix,USA,COD,3.2,true
+5,TechSupply Co 5,Jennifer Martinez,supplier5@business.com,+13550742484,3109 Industrial Blvd,Chicago,USA,Net 60,4.6,true
+6,Premium Parts Ltd 6,Robert Rodriguez,supplier6@business.com,+13599695912,6192 Industrial Blvd,Chicago,USA,COD,4.8,true
+7,TechSupply Co 7,Sarah Smith,supplier7@business.com,+15452020799,7241 Industrial Blvd,New York,USA,Net 30,4.2,true
+8,Component Central 8,Robert Johnson,supplier8@business.com,+14181983783,1961 Industrial Blvd,Los Angeles,USA,Net 60,3.2,false
+9,Premium Parts Ltd 9,Robert Brown,supplier9@business.com,+12936164361,8744 Industrial Blvd,San Antonio,USA,Net 30,4.5,true
+10,Premium Parts Ltd 10,Robert Brown,supplier10@business.com,+12999489175,356 Industrial Blvd,Phoenix,USA,Net 30,4.4,true
+11,Global Electronics 11,Jennifer Rodriguez,supplier11@business.com,+12894591395,6305 Industrial Blvd,San Jose,USA,COD,3.3,false
+12,Premium Parts Ltd 12,William Jones,supplier12@business.com,+19909178613,2923 Industrial Blvd,Dallas,USA,COD,4.0,true
+13,TechSupply Co 13,John Smith,supplier13@business.com,+15152792796,4905 Industrial Blvd,New York,USA,2/10 Net 30,3.1,true
+14,Component Central 14,Jane Miller,supplier14@business.com,+16007665181,3260 Industrial Blvd,Philadelphia,USA,COD,3.5,true
+15,Premium Parts Ltd 15,William Rodriguez,supplier15@business.com,+15335426625,8057 Industrial Blvd,Los Angeles,USA,2/10 Net 30,4.8,true
+16,TechSupply Co 16,Lisa Jones,supplier16@business.com,+13830565878,178 Industrial Blvd,Phoenix,USA,COD,4.1,true
+17,Component Central 17,John Garcia,supplier17@business.com,+14652005596,8415 Industrial Blvd,Philadelphia,USA,2/10 Net 30,3.9,true
+18,TechSupply Co 18,Jennifer Rodriguez,supplier18@business.com,+18894940388,7665 Industrial Blvd,Houston,USA,COD,4.1,true
+19,Component Central 19,William Johnson,supplier19@business.com,+17935675590,4584 Industrial Blvd,San Jose,USA,COD,4.0,true
+20,Global Electronics 20,Jane Miller,supplier20@business.com,+12995110479,9868 Industrial Blvd,New York,USA,Net 30,4.4,true
+21,TechSupply Co 21,Sarah Williams,supplier21@business.com,+18266874155,15 Industrial Blvd,Philadelphia,USA,COD,4.4,true
+22,Component Central 22,William Garcia,supplier22@business.com,+12646455674,8438 Industrial Blvd,Houston,USA,COD,4.6,true
+23,TechSupply Co 23,Robert Martinez,supplier23@business.com,+11920272667,267 Industrial Blvd,Dallas,USA,Net 60,3.6,true
+24,Global Electronics 24,John Martinez,supplier24@business.com,+13648807696,5328 Industrial Blvd,Houston,USA,COD,3.7,true
+25,TechSupply Co 25,Emily Johnson,supplier25@business.com,+18133282683,3517 Industrial Blvd,Phoenix,USA,COD,3.5,true

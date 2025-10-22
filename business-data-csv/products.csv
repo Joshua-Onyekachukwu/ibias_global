@@ -1,0 +1,501 @@
+id,name,description,category,brand,price,cost,sku,stock_quantity,weight,dimensions,rating,review_count,is_active,created_at
+1,OnePlus Smartphone Model 1,High-quality smartphones from OnePlus,Smartphones,OnePlus,1277,766,ONESMA001,152,713,5x6x6,4.6,397,true,2022-05-04
+2,Samsung Smart Watche Model 2,High-quality smart watches from Samsung,Smart Watches,Samsung,713,427,SAMSMA002,824,1688,7x16x1,3.1,622,true,2022-03-20
+3,HP Laptop Model 3,High-quality laptops from HP,Laptops,HP,745,447,HPLAP003,624,508,19x5x2,3.3,524,true,2022-01-07
+4,Apple Smartphone Model 4,High-quality smartphones from Apple,Smartphones,Apple,953,571,APPSMA004,887,945,16x7x7,4.0,16,false,2022-07-24
+5,Dell Laptop Model 5,High-quality laptops from Dell,Laptops,Dell,1261,756,DELLAP005,268,283,6x8x5,4.9,501,true,2023-07-20
+6,Samsung Smartphone Model 6,High-quality smartphones from Samsung,Smartphones,Samsung,576,345,SAMSMA006,817,655,7x6x6,4.7,747,true,2022-12-07
+7,Lenovo Laptop Model 7,High-quality laptops from Lenovo,Laptops,Lenovo,918,550,LENLAP007,537,2012,15x3x6,4.2,796,true,2023-05-19
+8,Sennheiser Headphone Model 8,High-quality headphones from Sennheiser,Headphones,Sennheiser,115,69,SENHEA008,171,1534,16x9x2,4.7,877,true,2022-04-22
+9,Dell Laptop Model 9,High-quality laptops from Dell,Laptops,Dell,1599,959,DELLAP009,247,160,12x14x4,4.6,320,true,2023-02-09
+10,Samsung Smart Watche Model 10,High-quality smart watches from Samsung,Smart Watches,Samsung,628,376,SAMSMA010,803,159,6x6x5,3.0,390,true,2023-11-09
+11,Google Smartphone Model 11,High-quality smartphones from Google,Smartphones,Google,1136,681,GOOSMA011,244,781,5x5x7,3.8,467,true,2023-09-13
+12,Apple Smart Watche Model 12,High-quality smart watches from Apple,Smart Watches,Apple,502,301,APPSMA012,189,214,19x9x5,3.1,792,true,2022-03-21
+13,Dell Laptop Model 13,High-quality laptops from Dell,Laptops,Dell,2087,1252,DELLAP013,486,615,18x12x7,3.1,390,true,2023-06-14
+14,Sennheiser Headphone Model 14,High-quality headphones from Sennheiser,Headphones,Sennheiser,191,114,SENHEA014,840,864,7x15x8,3.1,675,true,2022-05-24
+15,Bose Headphone Model 15,High-quality headphones from Bose,Headphones,Bose,236,141,BOSHEA015,416,1209,9x6x5,5.0,564,true,2023-11-14
+16,Dell Laptop Model 16,High-quality laptops from Dell,Laptops,Dell,2439,1463,DELLAP016,886,869,12x12x7,3.2,599,true,2023-04-07
+17,Lenovo Laptop Model 17,High-quality laptops from Lenovo,Laptops,Lenovo,1653,991,LENLAP017,522,1317,11x14x3,4.6,235,true,2023-05-01
+18,Apple Laptop Model 18,High-quality laptops from Apple,Laptops,Apple,2021,1212,APPLAP018,954,1724,12x16x1,4.7,726,true,2022-08-11
+19,Apple Smart Watche Model 19,High-quality smart watches from Apple,Smart Watches,Apple,130,78,APPSMA019,763,959,8x10x3,3.2,384,true,2023-04-13
+20,Samsung Smartphone Model 20,High-quality smartphones from Samsung,Smartphones,Samsung,331,198,SAMSMA020,1007,572,20x13x2,4.1,468,true,2023-08-09
+21,Lenovo Laptop Model 21,High-quality laptops from Lenovo,Laptops,Lenovo,1420,852,LENLAP021,758,493,23x14x9,3.7,50,true,2022-04-15
+22,Apple Smart Watche Model 22,High-quality smart watches from Apple,Smart Watches,Apple,694,416,APPSMA022,330,499,10x5x3,3.0,204,false,2023-10-06
+23,Lenovo Laptop Model 23,High-quality laptops from Lenovo,Laptops,Lenovo,1592,955,LENLAP023,710,312,5x4x4,3.3,41,true,2023-05-13
+24,Bose Headphone Model 24,High-quality headphones from Bose,Headphones,Bose,121,72,BOSHEA024,733,1074,19x3x8,3.9,778,true,2022-09-23
+25,Apple Headphone Model 25,High-quality headphones from Apple,Headphones,Apple,91,54,APPHEA025,64,1857,23x10x9,4.4,40,true,2022-02-22
+26,HP Laptop Model 26,High-quality laptops from HP,Laptops,HP,1953,1171,HPLAP026,851,1905,13x15x6,4.3,102,true,2023-09-08
+27,Lenovo Laptop Model 27,High-quality laptops from Lenovo,Laptops,Lenovo,1268,760,LENLAP027,903,1820,19x16x3,4.5,338,true,2022-03-20
+28,Sony Headphone Model 28,High-quality headphones from Sony,Headphones,Sony,240,144,SONHEA028,636,1344,12x17x8,4.6,793,true,2023-10-10
+29,OnePlus Smartphone Model 29,High-quality smartphones from OnePlus,Smartphones,OnePlus,887,532,ONESMA029,796,1049,14x14x1,4.5,640,true,2023-04-20
+30,Samsung Tablet Model 30,High-quality tablets from Samsung,Tablets,Samsung,946,567,SAMTAB030,267,992,13x3x7,4.9,353,true,2022-01-04
+31,Sony Headphone Model 31,High-quality headphones from Sony,Headphones,Sony,188,112,SONHEA031,162,974,23x3x1,3.1,464,true,2022-05-25
+32,HP Laptop Model 32,High-quality laptops from HP,Laptops,HP,531,318,HPLAP032,313,1884,21x14x10,3.7,369,true,2023-07-04
+33,Microsoft Tablet Model 33,High-quality tablets from Microsoft,Tablets,Microsoft,798,478,MICTAB033,787,1265,16x4x2,3.2,136,true,2023-03-04
+34,Apple Tablet Model 34,High-quality tablets from Apple,Tablets,Apple,1016,609,APPTAB034,284,987,11x3x7,3.2,853,true,2022-04-07
+35,Samsung Smart Watche Model 35,High-quality smart watches from Samsung,Smart Watches,Samsung,503,301,SAMSMA035,949,1487,14x8x10,4.8,468,true,2023-03-06
+36,Apple Laptop Model 36,High-quality laptops from Apple,Laptops,Apple,539,323,APPLAP036,808,1927,12x9x2,3.5,726,true,2022-01-09
+37,Amazon Tablet Model 37,High-quality tablets from Amazon,Tablets,Amazon,742,445,AMATAB037,946,623,20x4x3,4.8,985,true,2023-11-21
+38,HP Laptop Model 38,High-quality laptops from HP,Laptops,HP,540,324,HPLAP038,1008,477,11x16x6,3.8,897,true,2022-04-16
+39,Apple Smart Watche Model 39,High-quality smart watches from Apple,Smart Watches,Apple,275,165,APPSMA039,327,1199,23x9x5,3.8,383,true,2022-07-24
+40,Apple Laptop Model 40,High-quality laptops from Apple,Laptops,Apple,2987,1792,APPLAP040,484,1612,11x4x8,3.6,496,true,2022-06-08
+41,Microsoft Tablet Model 41,High-quality tablets from Microsoft,Tablets,Microsoft,700,420,MICTAB041,569,758,6x4x4,4.2,235,true,2023-05-08
+42,Garmin Smart Watche Model 42,High-quality smart watches from Garmin,Smart Watches,Garmin,543,325,GARSMA042,218,203,23x12x4,4.3,315,true,2023-09-16
+43,Apple Smart Watche Model 43,High-quality smart watches from Apple,Smart Watches,Apple,478,286,APPSMA043,881,476,9x14x10,4.6,785,true,2023-04-15
+44,HP Laptop Model 44,High-quality laptops from HP,Laptops,HP,2007,1204,HPLAP044,492,1055,11x9x4,4.6,770,true,2022-12-13
+45,Dell Laptop Model 45,High-quality laptops from Dell,Laptops,Dell,1300,780,DELLAP045,701,1505,5x7x8,4.1,459,true,2022-11-13
+46,HP Laptop Model 46,High-quality laptops from HP,Laptops,HP,1546,927,HPLAP046,507,839,7x6x7,3.2,550,true,2023-08-26
+47,Apple Headphone Model 47,High-quality headphones from Apple,Headphones,Apple,147,88,APPHEA047,65,1132,24x17x6,5.0,756,true,2023-04-10
+48,Sennheiser Headphone Model 48,High-quality headphones from Sennheiser,Headphones,Sennheiser,72,43,SENHEA048,790,1619,8x10x7,4.4,906,true,2022-03-22
+49,Apple Headphone Model 49,High-quality headphones from Apple,Headphones,Apple,104,62,APPHEA049,61,662,11x8x9,3.7,557,true,2023-01-04
+50,Apple Laptop Model 50,High-quality laptops from Apple,Laptops,Apple,2702,1621,APPLAP050,926,584,6x8x9,3.9,520,true,2023-04-05
+51,HP Laptop Model 51,High-quality laptops from HP,Laptops,HP,2564,1538,HPLAP051,990,1873,13x16x10,4.1,48,true,2022-12-01
+52,Amazon Tablet Model 52,High-quality tablets from Amazon,Tablets,Amazon,166,99,AMATAB052,1046,1749,12x13x2,4.5,211,false,2022-02-26
+53,Lenovo Laptop Model 53,High-quality laptops from Lenovo,Laptops,Lenovo,1811,1086,LENLAP053,215,2052,13x8x8,4.0,708,true,2022-08-13
+54,Apple Laptop Model 54,High-quality laptops from Apple,Laptops,Apple,2879,1727,APPLAP054,761,2099,15x12x10,4.9,86,false,2023-11-11
+55,HP Laptop Model 55,High-quality laptops from HP,Laptops,HP,1363,817,HPLAP055,258,2037,16x7x7,4.7,750,true,2023-08-31
+56,Garmin Smart Watche Model 56,High-quality smart watches from Garmin,Smart Watches,Garmin,634,380,GARSMA056,953,123,13x11x10,3.0,892,true,2023-03-15
+57,Microsoft Tablet Model 57,High-quality tablets from Microsoft,Tablets,Microsoft,610,366,MICTAB057,923,2033,8x13x7,3.2,353,true,2023-12-26
+58,Apple Headphone Model 58,High-quality headphones from Apple,Headphones,Apple,369,221,APPHEA058,1000,919,22x4x2,4.9,27,true,2023-12-24
+59,Apple Smart Watche Model 59,High-quality smart watches from Apple,Smart Watches,Apple,397,238,APPSMA059,835,358,14x14x6,4.6,64,true,2022-10-08
+60,Sony Headphone Model 60,High-quality headphones from Sony,Headphones,Sony,267,160,SONHEA060,847,1196,21x4x2,3.6,118,true,2022-08-02
+61,Apple Smart Watche Model 61,High-quality smart watches from Apple,Smart Watches,Apple,237,142,APPSMA061,551,314,15x4x2,3.8,278,true,2023-08-04
+62,Apple Smart Watche Model 62,High-quality smart watches from Apple,Smart Watches,Apple,411,246,APPSMA062,459,204,11x14x7,3.1,598,false,2022-06-14
+63,Dell Laptop Model 63,High-quality laptops from Dell,Laptops,Dell,1882,1129,DELLAP063,844,1208,19x12x7,3.0,483,true,2022-06-18
+64,Apple Headphone Model 64,High-quality headphones from Apple,Headphones,Apple,231,138,APPHEA064,280,1919,14x12x9,4.9,647,true,2023-05-16
+65,OnePlus Smartphone Model 65,High-quality smartphones from OnePlus,Smartphones,OnePlus,1248,748,ONESMA065,867,680,19x12x1,3.4,159,true,2023-06-10
+66,Microsoft Tablet Model 66,High-quality tablets from Microsoft,Tablets,Microsoft,1027,616,MICTAB066,938,1287,12x12x4,4.0,974,true,2022-02-06
+67,Fitbit Smart Watche Model 67,High-quality smart watches from Fitbit,Smart Watches,Fitbit,299,179,FITSMA067,405,944,8x7x3,4.2,419,true,2023-07-17
+68,Apple Headphone Model 68,High-quality headphones from Apple,Headphones,Apple,106,63,APPHEA068,422,121,21x13x6,3.1,967,true,2023-04-16
+69,Fitbit Smart Watche Model 69,High-quality smart watches from Fitbit,Smart Watches,Fitbit,590,354,FITSMA069,832,948,17x7x1,4.9,164,true,2023-04-25
+70,Sony Headphone Model 70,High-quality headphones from Sony,Headphones,Sony,329,197,SONHEA070,183,635,23x11x7,3.2,376,true,2022-03-31
+71,Apple Tablet Model 71,High-quality tablets from Apple,Tablets,Apple,822,493,APPTAB071,215,1494,20x11x4,4.6,438,true,2023-08-18
+72,OnePlus Smartphone Model 72,High-quality smartphones from OnePlus,Smartphones,OnePlus,1175,705,ONESMA072,744,2035,7x11x9,4.1,837,true,2023-03-12
+73,Samsung Smartphone Model 73,High-quality smartphones from Samsung,Smartphones,Samsung,945,567,SAMSMA073,905,141,12x17x10,4.3,152,true,2023-03-16
+74,Fitbit Smart Watche Model 74,High-quality smart watches from Fitbit,Smart Watches,Fitbit,208,124,FITSMA074,192,384,15x12x8,4.4,60,true,2023-07-25
+75,Amazon Tablet Model 75,High-quality tablets from Amazon,Tablets,Amazon,487,292,AMATAB075,666,1612,9x13x2,3.8,335,false,2022-01-19
+76,Sony Headphone Model 76,High-quality headphones from Sony,Headphones,Sony,65,39,SONHEA076,875,602,22x5x4,4.7,865,true,2023-03-04
+77,Fitbit Smart Watche Model 77,High-quality smart watches from Fitbit,Smart Watches,Fitbit,272,163,FITSMA077,943,1986,23x15x7,4.4,638,true,2023-06-11
+78,Apple Smartphone Model 78,High-quality smartphones from Apple,Smartphones,Apple,1098,658,APPSMA078,211,757,8x10x1,4.8,457,true,2023-03-27
+79,Samsung Tablet Model 79,High-quality tablets from Samsung,Tablets,Samsung,605,363,SAMTAB079,690,1179,11x9x4,4.8,693,true,2023-12-21
+80,Fitbit Smart Watche Model 80,High-quality smart watches from Fitbit,Smart Watches,Fitbit,471,282,FITSMA080,319,679,9x4x8,3.4,955,true,2023-02-05
+81,Sony Headphone Model 81,High-quality headphones from Sony,Headphones,Sony,102,61,SONHEA081,491,1564,21x12x8,4.6,122,true,2023-12-10
+82,Sennheiser Headphone Model 82,High-quality headphones from Sennheiser,Headphones,Sennheiser,259,155,SENHEA082,103,1384,10x4x8,4.3,142,true,2022-03-06
+83,Sennheiser Headphone Model 83,High-quality headphones from Sennheiser,Headphones,Sennheiser,377,226,SENHEA083,75,2002,13x13x4,3.8,581,true,2023-02-11
+84,Apple Tablet Model 84,High-quality tablets from Apple,Tablets,Apple,983,589,APPTAB084,490,1039,21x5x4,4.3,666,false,2023-12-02
+85,Amazon Tablet Model 85,High-quality tablets from Amazon,Tablets,Amazon,934,560,AMATAB085,1043,316,13x14x3,3.6,986,true,2022-06-09
+86,Garmin Smart Watche Model 86,High-quality smart watches from Garmin,Smart Watches,Garmin,361,216,GARSMA086,50,252,22x11x6,3.6,25,false,2022-04-04
+87,Apple Tablet Model 87,High-quality tablets from Apple,Tablets,Apple,567,340,APPTAB087,748,892,8x8x10,4.9,272,false,2022-09-24
+88,Apple Smart Watche Model 88,High-quality smart watches from Apple,Smart Watches,Apple,755,453,APPSMA088,802,1250,10x7x4,4.7,628,true,2023-04-04
+89,Sennheiser Headphone Model 89,High-quality headphones from Sennheiser,Headphones,Sennheiser,64,38,SENHEA089,303,1445,17x13x6,4.4,977,true,2022-06-16
+90,Apple Headphone Model 90,High-quality headphones from Apple,Headphones,Apple,283,169,APPHEA090,907,577,5x15x7,4.9,197,true,2022-02-13
+91,Samsung Tablet Model 91,High-quality tablets from Samsung,Tablets,Samsung,188,112,SAMTAB091,992,965,18x8x8,4.5,718,true,2023-09-24
+92,Apple Headphone Model 92,High-quality headphones from Apple,Headphones,Apple,398,238,APPHEA092,251,1196,9x4x9,4.4,614,true,2022-12-03
+93,Samsung Tablet Model 93,High-quality tablets from Samsung,Tablets,Samsung,246,147,SAMTAB093,727,1732,12x15x6,4.8,135,true,2023-01-04
+94,HP Laptop Model 94,High-quality laptops from HP,Laptops,HP,1348,808,HPLAP094,951,1391,7x11x7,3.0,45,true,2022-01-04
+95,Apple Tablet Model 95,High-quality tablets from Apple,Tablets,Apple,616,369,APPTAB095,906,262,12x5x6,4.0,725,true,2023-11-18
+96,Fitbit Smart Watche Model 96,High-quality smart watches from Fitbit,Smart Watches,Fitbit,655,393,FITSMA096,492,1156,12x10x7,4.6,970,true,2023-10-16
+97,Fitbit Smart Watche Model 97,High-quality smart watches from Fitbit,Smart Watches,Fitbit,475,285,FITSMA097,919,220,24x6x2,5.0,768,true,2023-03-31
+98,Bose Headphone Model 98,High-quality headphones from Bose,Headphones,Bose,219,131,BOSHEA098,153,646,9x12x3,4.0,213,true,2022-02-18
+99,Samsung Smartphone Model 99,High-quality smartphones from Samsung,Smartphones,Samsung,738,442,SAMSMA099,897,768,11x11x8,4.1,830,true,2022-02-13
+100,Lenovo Laptop Model 100,High-quality laptops from Lenovo,Laptops,Lenovo,593,355,LENLAP100,715,1961,21x6x7,4.5,190,true,2022-08-15
+101,Samsung Smart Watche Model 101,High-quality smart watches from Samsung,Smart Watches,Samsung,157,94,SAMSMA101,119,651,12x9x5,4.8,313,true,2022-08-04
+102,Apple Smart Watche Model 102,High-quality smart watches from Apple,Smart Watches,Apple,368,220,APPSMA102,455,569,19x17x6,3.3,86,true,2023-12-03
+103,Microsoft Tablet Model 103,High-quality tablets from Microsoft,Tablets,Microsoft,313,187,MICTAB103,377,1326,18x3x2,3.8,593,true,2022-06-12
+104,Samsung Smartphone Model 104,High-quality smartphones from Samsung,Smartphones,Samsung,777,466,SAMSMA104,982,475,11x15x6,4.3,214,true,2022-04-25
+105,Apple Smart Watche Model 105,High-quality smart watches from Apple,Smart Watches,Apple,444,266,APPSMA105,897,1070,15x16x9,4.8,119,false,2022-12-21
+106,Apple Smartphone Model 106,High-quality smartphones from Apple,Smartphones,Apple,1263,757,APPSMA106,616,1910,11x4x6,3.3,401,true,2022-12-25
+107,Apple Laptop Model 107,High-quality laptops from Apple,Laptops,Apple,767,460,APPLAP107,996,1459,22x10x9,3.7,306,true,2022-03-18
+108,Amazon Tablet Model 108,High-quality tablets from Amazon,Tablets,Amazon,948,568,AMATAB108,434,844,7x11x6,4.4,406,true,2022-09-13
+109,Samsung Tablet Model 109,High-quality tablets from Samsung,Tablets,Samsung,291,174,SAMTAB109,777,596,11x11x4,4.3,79,true,2022-12-06
+110,Amazon Tablet Model 110,High-quality tablets from Amazon,Tablets,Amazon,1030,618,AMATAB110,356,318,12x13x4,4.6,918,true,2022-01-09
+111,Garmin Smart Watche Model 111,High-quality smart watches from Garmin,Smart Watches,Garmin,550,330,GARSMA111,837,202,11x15x2,4.9,658,true,2022-06-25
+112,Sony Headphone Model 112,High-quality headphones from Sony,Headphones,Sony,273,163,SONHEA112,348,1026,6x6x5,3.0,418,false,2022-06-01
+113,Apple Tablet Model 113,High-quality tablets from Apple,Tablets,Apple,617,370,APPTAB113,355,774,22x12x4,4.1,152,true,2023-10-27
+114,Apple Laptop Model 114,High-quality laptops from Apple,Laptops,Apple,1945,1167,APPLAP114,984,782,21x7x4,3.2,847,true,2022-09-22
+115,Apple Smartphone Model 115,High-quality smartphones from Apple,Smartphones,Apple,844,506,APPSMA115,711,943,15x7x3,4.2,779,true,2023-05-06
+116,Google Smartphone Model 116,High-quality smartphones from Google,Smartphones,Google,903,541,GOOSMA116,897,1811,9x10x10,4.2,342,true,2023-06-27
+117,OnePlus Smartphone Model 117,High-quality smartphones from OnePlus,Smartphones,OnePlus,1200,720,ONESMA117,944,248,18x9x9,3.8,126,false,2022-12-27
+118,Apple Headphone Model 118,High-quality headphones from Apple,Headphones,Apple,226,135,APPHEA118,89,739,11x11x2,4.5,351,true,2022-01-14
+119,Samsung Smart Watche Model 119,High-quality smart watches from Samsung,Smart Watches,Samsung,727,436,SAMSMA119,745,1180,16x11x3,4.3,877,true,2023-05-22
+120,Samsung Tablet Model 120,High-quality tablets from Samsung,Tablets,Samsung,554,332,SAMTAB120,851,1153,22x17x3,4.6,555,true,2023-01-07
+121,OnePlus Smartphone Model 121,High-quality smartphones from OnePlus,Smartphones,OnePlus,512,307,ONESMA121,933,1272,19x10x3,4.3,319,false,2022-11-25
+122,Apple Smartphone Model 122,High-quality smartphones from Apple,Smartphones,Apple,597,358,APPSMA122,874,1554,24x15x1,4.4,783,true,2023-10-12
+123,OnePlus Smartphone Model 123,High-quality smartphones from OnePlus,Smartphones,OnePlus,1001,600,ONESMA123,472,1138,13x7x9,3.6,925,true,2022-05-22
+124,Lenovo Laptop Model 124,High-quality laptops from Lenovo,Laptops,Lenovo,1007,604,LENLAP124,142,1911,16x17x6,3.3,340,false,2023-06-12
+125,Samsung Smartphone Model 125,High-quality smartphones from Samsung,Smartphones,Samsung,351,210,SAMSMA125,800,537,19x7x2,3.1,589,true,2023-03-13
+126,Lenovo Laptop Model 126,High-quality laptops from Lenovo,Laptops,Lenovo,1675,1005,LENLAP126,770,1439,21x16x7,4.0,553,false,2022-06-05
+127,Lenovo Laptop Model 127,High-quality laptops from Lenovo,Laptops,Lenovo,738,442,LENLAP127,601,1929,6x15x10,3.3,917,true,2023-12-07
+128,Apple Tablet Model 128,High-quality tablets from Apple,Tablets,Apple,568,340,APPTAB128,679,342,21x8x10,4.0,473,true,2023-08-10
+129,Fitbit Smart Watche Model 129,High-quality smart watches from Fitbit,Smart Watches,Fitbit,223,133,FITSMA129,115,1182,14x17x6,3.6,560,true,2023-09-18
+130,Samsung Smart Watche Model 130,High-quality smart watches from Samsung,Smart Watches,Samsung,396,237,SAMSMA130,930,230,23x9x2,3.5,572,true,2023-01-03
+131,Sennheiser Headphone Model 131,High-quality headphones from Sennheiser,Headphones,Sennheiser,214,128,SENHEA131,977,2075,15x5x4,4.4,918,true,2022-06-22
+132,Bose Headphone Model 132,High-quality headphones from Bose,Headphones,Bose,65,39,BOSHEA132,94,2070,19x6x9,4.2,951,true,2022-12-07
+133,Samsung Tablet Model 133,High-quality tablets from Samsung,Tablets,Samsung,307,184,SAMTAB133,228,1093,23x15x2,3.1,264,true,2023-03-27
+134,Bose Headphone Model 134,High-quality headphones from Bose,Headphones,Bose,384,230,BOSHEA134,392,179,13x5x10,4.8,430,true,2023-10-14
+135,Lenovo Laptop Model 135,High-quality laptops from Lenovo,Laptops,Lenovo,2758,1654,LENLAP135,535,1167,9x8x7,5.0,977,true,2023-11-07
+136,Fitbit Smart Watche Model 136,High-quality smart watches from Fitbit,Smart Watches,Fitbit,577,346,FITSMA136,813,292,5x5x2,3.8,221,false,2023-09-01
+137,Dell Laptop Model 137,High-quality laptops from Dell,Laptops,Dell,1765,1059,DELLAP137,290,139,22x7x3,4.2,515,true,2022-10-09
+138,Apple Headphone Model 138,High-quality headphones from Apple,Headphones,Apple,225,135,APPHEA138,349,691,9x5x4,3.2,450,true,2023-02-24
+139,Bose Headphone Model 139,High-quality headphones from Bose,Headphones,Bose,124,74,BOSHEA139,1024,252,13x9x8,4.7,503,true,2022-10-07
+140,Samsung Tablet Model 140,High-quality tablets from Samsung,Tablets,Samsung,577,346,SAMTAB140,290,191,22x3x4,4.7,655,true,2023-12-14
+141,Samsung Tablet Model 141,High-quality tablets from Samsung,Tablets,Samsung,226,135,SAMTAB141,528,1078,8x8x10,3.6,226,true,2022-03-10
+142,Garmin Smart Watche Model 142,High-quality smart watches from Garmin,Smart Watches,Garmin,489,293,GARSMA142,414,1466,6x16x2,4.2,535,true,2023-02-27
+143,Sennheiser Headphone Model 143,High-quality headphones from Sennheiser,Headphones,Sennheiser,299,179,SENHEA143,925,1647,5x11x5,4.9,509,true,2022-12-05
+144,Samsung Smartphone Model 144,High-quality smartphones from Samsung,Smartphones,Samsung,413,247,SAMSMA144,680,1448,7x16x10,3.9,609,true,2023-07-13
+145,Sennheiser Headphone Model 145,High-quality headphones from Sennheiser,Headphones,Sennheiser,392,235,SENHEA145,367,692,14x17x10,4.1,140,true,2022-05-12
+146,Microsoft Tablet Model 146,High-quality tablets from Microsoft,Tablets,Microsoft,215,129,MICTAB146,56,1651,19x16x7,4.9,869,true,2023-07-12
+147,Apple Headphone Model 147,High-quality headphones from Apple,Headphones,Apple,244,146,APPHEA147,922,1457,19x4x5,4.7,766,true,2022-09-03
+148,HP Laptop Model 148,High-quality laptops from HP,Laptops,HP,1951,1170,HPLAP148,929,868,5x5x2,4.0,955,true,2022-05-12
+149,Samsung Smart Watche Model 149,High-quality smart watches from Samsung,Smart Watches,Samsung,734,440,SAMSMA149,242,1588,10x9x1,3.5,578,true,2022-03-19
+150,Google Smartphone Model 150,High-quality smartphones from Google,Smartphones,Google,622,373,GOOSMA150,670,680,9x7x4,3.5,99,true,2022-05-25
+151,Lenovo Laptop Model 151,High-quality laptops from Lenovo,Laptops,Lenovo,1476,885,LENLAP151,916,1145,8x7x9,4.7,281,false,2023-10-17
+152,Dell Laptop Model 152,High-quality laptops from Dell,Laptops,Dell,660,396,DELLAP152,62,318,5x4x7,3.1,95,true,2023-08-23
+153,Dell Laptop Model 153,High-quality laptops from Dell,Laptops,Dell,1210,726,DELLAP153,382,1621,9x10x5,3.2,661,true,2023-08-19
+154,Samsung Tablet Model 154,High-quality tablets from Samsung,Tablets,Samsung,160,96,SAMTAB154,348,1058,21x12x7,3.9,549,true,2023-06-27
+155,Apple Headphone Model 155,High-quality headphones from Apple,Headphones,Apple,245,147,APPHEA155,539,1840,20x16x10,4.4,690,true,2022-04-06
+156,Apple Tablet Model 156,High-quality tablets from Apple,Tablets,Apple,1005,603,APPTAB156,706,186,5x14x9,4.9,966,true,2022-01-26
+157,Microsoft Tablet Model 157,High-quality tablets from Microsoft,Tablets,Microsoft,922,553,MICTAB157,359,421,23x15x6,4.9,1003,true,2022-08-09
+158,Apple Smart Watche Model 158,High-quality smart watches from Apple,Smart Watches,Apple,384,230,APPSMA158,147,1464,8x6x6,4.3,959,true,2023-08-21
+159,Samsung Smart Watche Model 159,High-quality smart watches from Samsung,Smart Watches,Samsung,557,334,SAMSMA159,983,1021,16x7x10,4.8,281,true,2022-10-09
+160,HP Laptop Model 160,High-quality laptops from HP,Laptops,HP,1893,1135,HPLAP160,837,837,23x14x3,4.7,415,true,2022-12-02
+161,Samsung Smart Watche Model 161,High-quality smart watches from Samsung,Smart Watches,Samsung,603,361,SAMSMA161,799,801,11x9x10,3.9,986,true,2022-01-14
+162,Amazon Tablet Model 162,High-quality tablets from Amazon,Tablets,Amazon,391,234,AMATAB162,969,675,6x12x5,3.4,308,true,2023-06-18
+163,Apple Smart Watche Model 163,High-quality smart watches from Apple,Smart Watches,Apple,197,118,APPSMA163,709,1938,13x17x6,4.5,1001,true,2023-11-05
+164,Apple Smart Watche Model 164,High-quality smart watches from Apple,Smart Watches,Apple,106,63,APPSMA164,115,615,11x16x2,3.5,227,true,2023-04-24
+165,OnePlus Smartphone Model 165,High-quality smartphones from OnePlus,Smartphones,OnePlus,977,586,ONESMA165,944,1512,11x16x9,3.8,973,true,2022-10-13
+166,Apple Laptop Model 166,High-quality laptops from Apple,Laptops,Apple,1115,669,APPLAP166,628,1724,21x12x6,3.9,632,true,2023-03-27
+167,Apple Smartphone Model 167,High-quality smartphones from Apple,Smartphones,Apple,641,384,APPSMA167,741,1922,14x4x4,4.4,328,true,2023-10-13
+168,Apple Tablet Model 168,High-quality tablets from Apple,Tablets,Apple,1061,636,APPTAB168,260,951,24x12x8,4.7,360,true,2023-06-23
+169,Bose Headphone Model 169,High-quality headphones from Bose,Headphones,Bose,285,171,BOSHEA169,450,1092,20x7x8,4.4,105,true,2022-02-05
+170,Samsung Tablet Model 170,High-quality tablets from Samsung,Tablets,Samsung,804,482,SAMTAB170,446,760,13x5x6,4.8,61,true,2023-06-16
+171,Bose Headphone Model 171,High-quality headphones from Bose,Headphones,Bose,171,102,BOSHEA171,138,1616,21x12x5,4.9,317,true,2022-05-05
+172,HP Laptop Model 172,High-quality laptops from HP,Laptops,HP,2287,1372,HPLAP172,476,1803,19x11x10,3.3,83,true,2023-09-24
+173,Sennheiser Headphone Model 173,High-quality headphones from Sennheiser,Headphones,Sennheiser,381,228,SENHEA173,374,821,23x3x6,3.2,414,true,2022-11-30
+174,Apple Laptop Model 174,High-quality laptops from Apple,Laptops,Apple,2643,1585,APPLAP174,156,494,10x12x2,3.4,160,true,2022-10-01
+175,Samsung Smart Watche Model 175,High-quality smart watches from Samsung,Smart Watches,Samsung,613,367,SAMSMA175,725,2090,22x8x1,4.5,642,true,2023-09-20
+176,Samsung Tablet Model 176,High-quality tablets from Samsung,Tablets,Samsung,366,219,SAMTAB176,411,1242,19x9x2,4.0,227,true,2022-06-30
+177,Samsung Tablet Model 177,High-quality tablets from Samsung,Tablets,Samsung,966,579,SAMTAB177,186,1412,16x12x3,3.7,564,true,2023-12-09
+178,Sony Headphone Model 178,High-quality headphones from Sony,Headphones,Sony,248,148,SONHEA178,972,829,24x16x1,4.5,341,true,2022-06-24
+179,Garmin Smart Watche Model 179,High-quality smart watches from Garmin,Smart Watches,Garmin,256,153,GARSMA179,402,151,7x13x9,4.3,1009,true,2022-08-08
+180,Apple Smart Watche Model 180,High-quality smart watches from Apple,Smart Watches,Apple,557,334,APPSMA180,273,1000,10x3x3,4.0,237,true,2022-06-08
+181,Samsung Smartphone Model 181,High-quality smartphones from Samsung,Smartphones,Samsung,1234,740,SAMSMA181,798,1400,24x5x4,5.0,984,true,2023-08-02
+182,HP Laptop Model 182,High-quality laptops from HP,Laptops,HP,1669,1001,HPLAP182,171,2095,20x13x4,3.1,536,true,2022-08-13
+183,Amazon Tablet Model 183,High-quality tablets from Amazon,Tablets,Amazon,157,94,AMATAB183,328,299,15x11x8,4.4,41,true,2022-04-09
+184,Garmin Smart Watche Model 184,High-quality smart watches from Garmin,Smart Watches,Garmin,268,160,GARSMA184,207,1816,6x17x4,4.6,225,true,2023-02-22
+185,Apple Smart Watche Model 185,High-quality smart watches from Apple,Smart Watches,Apple,112,67,APPSMA185,689,1186,12x7x2,3.3,43,true,2022-03-26
+186,OnePlus Smartphone Model 186,High-quality smartphones from OnePlus,Smartphones,OnePlus,782,469,ONESMA186,725,897,11x14x2,4.4,523,true,2023-10-21
+187,Samsung Smart Watche Model 187,High-quality smart watches from Samsung,Smart Watches,Samsung,614,368,SAMSMA187,426,1380,23x3x7,3.5,98,true,2023-02-19
+188,HP Laptop Model 188,High-quality laptops from HP,Laptops,HP,1374,824,HPLAP188,926,1440,13x3x2,5.0,505,true,2023-05-04
+189,Dell Laptop Model 189,High-quality laptops from Dell,Laptops,Dell,2215,1329,DELLAP189,477,1803,11x15x10,4.6,914,true,2023-11-01
+190,Sennheiser Headphone Model 190,High-quality headphones from Sennheiser,Headphones,Sennheiser,153,91,SENHEA190,964,583,23x16x10,4.3,584,true,2023-07-08
+191,Lenovo Laptop Model 191,High-quality laptops from Lenovo,Laptops,Lenovo,2031,1218,LENLAP191,104,169,19x14x5,4.9,462,true,2022-01-27
+192,Fitbit Smart Watche Model 192,High-quality smart watches from Fitbit,Smart Watches,Fitbit,659,395,FITSMA192,220,315,7x9x1,4.4,305,true,2023-02-05
+193,Samsung Tablet Model 193,High-quality tablets from Samsung,Tablets,Samsung,797,478,SAMTAB193,637,1431,15x15x4,3.5,54,false,2022-01-17
+194,Sennheiser Headphone Model 194,High-quality headphones from Sennheiser,Headphones,Sennheiser,324,194,SENHEA194,66,666,17x4x10,3.4,25,false,2022-07-01
+195,OnePlus Smartphone Model 195,High-quality smartphones from OnePlus,Smartphones,OnePlus,490,294,ONESMA195,598,416,14x15x7,4.6,488,true,2023-04-03
+196,Garmin Smart Watche Model 196,High-quality smart watches from Garmin,Smart Watches,Garmin,562,337,GARSMA196,300,779,11x16x4,3.0,748,true,2022-05-26
+197,Apple Smartphone Model 197,High-quality smartphones from Apple,Smartphones,Apple,882,529,APPSMA197,174,944,20x3x1,3.4,609,false,2022-11-12
+198,OnePlus Smartphone Model 198,High-quality smartphones from OnePlus,Smartphones,OnePlus,760,456,ONESMA198,723,1792,11x16x8,3.5,286,false,2022-09-18
+199,Samsung Smartphone Model 199,High-quality smartphones from Samsung,Smartphones,Samsung,391,234,SAMSMA199,516,735,16x14x8,4.7,375,true,2023-03-07
+200,Apple Headphone Model 200,High-quality headphones from Apple,Headphones,Apple,181,108,APPHEA200,197,1997,8x10x9,4.9,423,true,2022-09-10
+201,Samsung Tablet Model 201,High-quality tablets from Samsung,Tablets,Samsung,550,330,SAMTAB201,921,1466,19x15x8,3.3,39,true,2023-03-08
+202,OnePlus Smartphone Model 202,High-quality smartphones from OnePlus,Smartphones,OnePlus,578,346,ONESMA202,538,908,10x7x10,3.0,706,true,2023-09-01
+203,Apple Headphone Model 203,High-quality headphones from Apple,Headphones,Apple,261,156,APPHEA203,840,740,17x17x7,3.2,230,true,2022-10-09
+204,Apple Headphone Model 204,High-quality headphones from Apple,Headphones,Apple,302,181,APPHEA204,158,1475,19x13x6,4.1,135,true,2022-04-03
+205,Samsung Smart Watche Model 205,High-quality smart watches from Samsung,Smart Watches,Samsung,431,258,SAMSMA205,775,148,8x5x5,4.9,205,true,2023-03-21
+206,Samsung Tablet Model 206,High-quality tablets from Samsung,Tablets,Samsung,1015,609,SAMTAB206,927,566,7x9x6,3.6,172,true,2022-04-10
+207,HP Laptop Model 207,High-quality laptops from HP,Laptops,HP,1972,1183,HPLAP207,1017,1002,13x5x7,3.5,483,true,2022-10-04
+208,Dell Laptop Model 208,High-quality laptops from Dell,Laptops,Dell,1859,1115,DELLAP208,65,766,17x13x6,4.8,898,true,2022-05-02
+209,Amazon Tablet Model 209,High-quality tablets from Amazon,Tablets,Amazon,465,279,AMATAB209,886,566,7x11x9,3.8,370,true,2022-05-15
+210,Samsung Tablet Model 210,High-quality tablets from Samsung,Tablets,Samsung,348,208,SAMTAB210,1003,2085,8x4x8,3.5,486,true,2023-10-03
+211,Samsung Smart Watche Model 211,High-quality smart watches from Samsung,Smart Watches,Samsung,780,468,SAMSMA211,585,1243,23x11x9,3.6,982,true,2022-07-06
+212,Garmin Smart Watche Model 212,High-quality smart watches from Garmin,Smart Watches,Garmin,607,364,GARSMA212,209,1268,20x10x7,4.1,814,true,2023-12-07
+213,Apple Tablet Model 213,High-quality tablets from Apple,Tablets,Apple,1093,655,APPTAB213,604,1377,6x6x8,3.7,502,true,2022-06-17
+214,Microsoft Tablet Model 214,High-quality tablets from Microsoft,Tablets,Microsoft,893,535,MICTAB214,515,1611,24x16x3,4.1,17,true,2022-11-21
+215,Lenovo Laptop Model 215,High-quality laptops from Lenovo,Laptops,Lenovo,1724,1034,LENLAP215,364,504,6x17x9,3.4,162,true,2023-10-03
+216,Samsung Smartphone Model 216,High-quality smartphones from Samsung,Smartphones,Samsung,1035,621,SAMSMA216,467,1929,7x5x5,4.6,316,true,2023-12-21
+217,Amazon Tablet Model 217,High-quality tablets from Amazon,Tablets,Amazon,549,329,AMATAB217,727,1737,20x16x3,3.8,116,true,2022-01-03
+218,Apple Laptop Model 218,High-quality laptops from Apple,Laptops,Apple,1021,612,APPLAP218,667,512,21x17x5,4.2,934,true,2022-05-03
+219,Google Smartphone Model 219,High-quality smartphones from Google,Smartphones,Google,1054,632,GOOSMA219,809,1503,23x15x8,3.5,273,true,2022-05-03
+220,Samsung Smart Watche Model 220,High-quality smart watches from Samsung,Smart Watches,Samsung,190,114,SAMSMA220,112,1740,20x7x6,3.6,488,true,2023-06-25
+221,Microsoft Tablet Model 221,High-quality tablets from Microsoft,Tablets,Microsoft,987,592,MICTAB221,962,1161,5x16x2,3.6,936,true,2023-09-14
+222,Samsung Smart Watche Model 222,High-quality smart watches from Samsung,Smart Watches,Samsung,269,161,SAMSMA222,188,179,7x16x6,4.2,203,true,2023-09-16
+223,Apple Smart Watche Model 223,High-quality smart watches from Apple,Smart Watches,Apple,343,205,APPSMA223,494,713,24x12x1,3.9,349,true,2023-05-23
+224,Samsung Smart Watche Model 224,High-quality smart watches from Samsung,Smart Watches,Samsung,476,285,SAMSMA224,540,1041,22x10x5,4.5,905,true,2022-03-10
+225,Dell Laptop Model 225,High-quality laptops from Dell,Laptops,Dell,764,458,DELLAP225,463,2091,11x12x9,4.7,675,true,2023-04-23
+226,Google Smartphone Model 226,High-quality smartphones from Google,Smartphones,Google,898,538,GOOSMA226,558,458,23x9x5,4.0,587,true,2023-08-23
+227,Apple Tablet Model 227,High-quality tablets from Apple,Tablets,Apple,620,372,APPTAB227,591,349,14x6x9,3.5,635,true,2022-08-21
+228,Sony Headphone Model 228,High-quality headphones from Sony,Headphones,Sony,384,230,SONHEA228,649,1306,16x8x3,3.8,349,true,2022-09-05
+229,Samsung Smartphone Model 229,High-quality smartphones from Samsung,Smartphones,Samsung,875,525,SAMSMA229,359,1598,11x12x7,4.7,1001,true,2022-12-20
+230,HP Laptop Model 230,High-quality laptops from HP,Laptops,HP,677,406,HPLAP230,253,154,11x8x3,4.4,540,true,2023-09-19
+231,Microsoft Tablet Model 231,High-quality tablets from Microsoft,Tablets,Microsoft,426,255,MICTAB231,769,1087,21x10x5,3.7,200,true,2023-12-23
+232,Fitbit Smart Watche Model 232,High-quality smart watches from Fitbit,Smart Watches,Fitbit,596,357,FITSMA232,375,1128,8x14x2,3.4,334,true,2023-11-30
+233,Dell Laptop Model 233,High-quality laptops from Dell,Laptops,Dell,2547,1528,DELLAP233,692,787,5x6x9,4.4,376,true,2023-02-19
+234,Microsoft Tablet Model 234,High-quality tablets from Microsoft,Tablets,Microsoft,452,271,MICTAB234,460,1721,24x11x7,3.3,1006,true,2022-12-20
+235,Samsung Tablet Model 235,High-quality tablets from Samsung,Tablets,Samsung,279,167,SAMTAB235,900,724,10x6x4,4.9,575,true,2023-11-02
+236,Amazon Tablet Model 236,High-quality tablets from Amazon,Tablets,Amazon,1034,620,AMATAB236,820,1213,13x5x6,4.9,358,true,2023-08-10
+237,Apple Tablet Model 237,High-quality tablets from Apple,Tablets,Apple,176,105,APPTAB237,599,1590,9x6x6,3.8,221,true,2022-05-05
+238,Samsung Tablet Model 238,High-quality tablets from Samsung,Tablets,Samsung,600,360,SAMTAB238,433,2041,5x11x2,4.8,714,true,2023-04-12
+239,Fitbit Smart Watche Model 239,High-quality smart watches from Fitbit,Smart Watches,Fitbit,532,319,FITSMA239,206,494,10x8x4,4.4,633,false,2023-09-18
+240,Bose Headphone Model 240,High-quality headphones from Bose,Headphones,Bose,221,132,BOSHEA240,574,868,22x4x8,3.5,601,true,2023-08-04
+241,Apple Headphone Model 241,High-quality headphones from Apple,Headphones,Apple,60,36,APPHEA241,191,1493,10x5x4,3.0,133,true,2023-12-09
+242,Sony Headphone Model 242,High-quality headphones from Sony,Headphones,Sony,281,168,SONHEA242,736,1248,24x5x6,3.2,157,true,2023-08-04
+243,Sennheiser Headphone Model 243,High-quality headphones from Sennheiser,Headphones,Sennheiser,350,210,SENHEA243,737,1614,19x10x7,3.8,632,true,2022-06-27
+244,Sony Headphone Model 244,High-quality headphones from Sony,Headphones,Sony,64,38,SONHEA244,1034,769,24x3x3,4.8,891,true,2023-08-12
+245,Lenovo Laptop Model 245,High-quality laptops from Lenovo,Laptops,Lenovo,2144,1286,LENLAP245,654,1095,20x11x6,4.6,631,true,2023-10-10
+246,Dell Laptop Model 246,High-quality laptops from Dell,Laptops,Dell,883,529,DELLAP246,338,177,18x14x4,4.5,85,true,2023-09-11
+247,Samsung Tablet Model 247,High-quality tablets from Samsung,Tablets,Samsung,733,439,SAMTAB247,109,1517,11x5x2,3.3,542,true,2022-01-18
+248,Fitbit Smart Watche Model 248,High-quality smart watches from Fitbit,Smart Watches,Fitbit,309,185,FITSMA248,60,1459,7x10x5,4.9,53,true,2022-01-13
+249,Apple Smartphone Model 249,High-quality smartphones from Apple,Smartphones,Apple,434,260,APPSMA249,966,338,17x16x3,3.5,172,true,2023-09-24
+250,Lenovo Laptop Model 250,High-quality laptops from Lenovo,Laptops,Lenovo,1417,850,LENLAP250,473,1668,5x16x3,3.3,62,true,2023-03-06
+251,Lenovo Laptop Model 251,High-quality laptops from Lenovo,Laptops,Lenovo,2770,1662,LENLAP251,543,1208,9x11x10,3.1,655,false,2022-11-30
+252,Apple Smart Watche Model 252,High-quality smart watches from Apple,Smart Watches,Apple,540,324,APPSMA252,705,345,24x11x6,4.9,149,true,2022-09-25
+253,Microsoft Tablet Model 253,High-quality tablets from Microsoft,Tablets,Microsoft,256,153,MICTAB253,285,934,16x8x2,4.2,629,true,2023-11-26
+254,Samsung Tablet Model 254,High-quality tablets from Samsung,Tablets,Samsung,1069,641,SAMTAB254,273,2029,19x6x10,4.4,585,true,2023-10-09
+255,Apple Smart Watche Model 255,High-quality smart watches from Apple,Smart Watches,Apple,456,273,APPSMA255,768,622,18x15x2,4.0,410,true,2023-12-10
+256,Apple Headphone Model 256,High-quality headphones from Apple,Headphones,Apple,371,222,APPHEA256,745,138,10x13x10,3.0,391,true,2022-06-26
+257,Sony Headphone Model 257,High-quality headphones from Sony,Headphones,Sony,321,192,SONHEA257,774,1996,9x7x6,4.4,237,false,2023-12-15
+258,Samsung Tablet Model 258,High-quality tablets from Samsung,Tablets,Samsung,456,273,SAMTAB258,1028,625,15x5x10,4.7,988,true,2022-10-25
+259,Bose Headphone Model 259,High-quality headphones from Bose,Headphones,Bose,143,85,BOSHEA259,136,535,12x17x7,4.3,139,true,2022-03-14
+260,OnePlus Smartphone Model 260,High-quality smartphones from OnePlus,Smartphones,OnePlus,311,186,ONESMA260,80,1797,24x13x6,4.5,905,true,2023-12-13
+261,Samsung Tablet Model 261,High-quality tablets from Samsung,Tablets,Samsung,1047,628,SAMTAB261,759,192,9x17x8,4.8,266,true,2022-09-10
+262,Samsung Tablet Model 262,High-quality tablets from Samsung,Tablets,Samsung,425,255,SAMTAB262,483,344,13x15x7,3.9,586,true,2022-12-22
+263,HP Laptop Model 263,High-quality laptops from HP,Laptops,HP,2803,1681,HPLAP263,441,452,23x15x1,4.6,115,true,2022-09-17
+264,OnePlus Smartphone Model 264,High-quality smartphones from OnePlus,Smartphones,OnePlus,804,482,ONESMA264,152,1428,24x3x8,4.0,505,true,2022-04-27
+265,Dell Laptop Model 265,High-quality laptops from Dell,Laptops,Dell,1309,785,DELLAP265,160,864,18x6x4,4.2,639,true,2023-12-09
+266,Apple Headphone Model 266,High-quality headphones from Apple,Headphones,Apple,93,55,APPHEA266,959,1975,21x6x5,3.1,347,true,2023-04-26
+267,Dell Laptop Model 267,High-quality laptops from Dell,Laptops,Dell,2137,1282,DELLAP267,797,596,24x7x5,3.9,419,true,2023-10-15
+268,Apple Headphone Model 268,High-quality headphones from Apple,Headphones,Apple,187,112,APPHEA268,140,1154,18x5x5,3.9,844,true,2022-08-24
+269,HP Laptop Model 269,High-quality laptops from HP,Laptops,HP,1405,843,HPLAP269,91,1691,11x11x1,4.2,410,true,2023-08-27
+270,Apple Smart Watche Model 270,High-quality smart watches from Apple,Smart Watches,Apple,571,342,APPSMA270,275,807,10x12x2,3.9,928,true,2022-10-23
+271,OnePlus Smartphone Model 271,High-quality smartphones from OnePlus,Smartphones,OnePlus,1210,726,ONESMA271,876,825,9x6x8,3.8,66,true,2022-02-16
+272,Amazon Tablet Model 272,High-quality tablets from Amazon,Tablets,Amazon,256,153,AMATAB272,1032,493,8x6x1,3.4,286,false,2023-01-13
+273,Lenovo Laptop Model 273,High-quality laptops from Lenovo,Laptops,Lenovo,1543,925,LENLAP273,878,1710,5x13x1,4.8,240,true,2022-04-01
+274,Apple Smartphone Model 274,High-quality smartphones from Apple,Smartphones,Apple,660,396,APPSMA274,265,1270,10x17x2,3.5,747,true,2022-04-05
+275,Lenovo Laptop Model 275,High-quality laptops from Lenovo,Laptops,Lenovo,2263,1357,LENLAP275,451,1315,22x5x3,3.6,599,true,2022-03-07
+276,Lenovo Laptop Model 276,High-quality laptops from Lenovo,Laptops,Lenovo,2430,1458,LENLAP276,176,2094,22x9x9,4.2,704,true,2023-01-18
+277,Apple Tablet Model 277,High-quality tablets from Apple,Tablets,Apple,298,178,APPTAB277,617,2072,10x17x2,4.5,226,true,2023-12-12
+278,Microsoft Tablet Model 278,High-quality tablets from Microsoft,Tablets,Microsoft,326,195,MICTAB278,878,333,23x14x9,3.4,759,true,2022-09-24
+279,Apple Smartphone Model 279,High-quality smartphones from Apple,Smartphones,Apple,543,325,APPSMA279,390,391,17x12x9,4.5,169,true,2022-04-14
+280,Amazon Tablet Model 280,High-quality tablets from Amazon,Tablets,Amazon,442,265,AMATAB280,668,2070,8x11x7,3.8,49,true,2022-06-19
+281,Microsoft Tablet Model 281,High-quality tablets from Microsoft,Tablets,Microsoft,850,510,MICTAB281,549,508,15x10x5,4.9,927,false,2023-09-08
+282,Apple Laptop Model 282,High-quality laptops from Apple,Laptops,Apple,1924,1154,APPLAP282,888,1694,18x10x1,4.2,886,true,2023-01-21
+283,Fitbit Smart Watche Model 283,High-quality smart watches from Fitbit,Smart Watches,Fitbit,646,387,FITSMA283,831,2024,7x7x4,4.7,814,false,2023-09-19
+284,Bose Headphone Model 284,High-quality headphones from Bose,Headphones,Bose,114,68,BOSHEA284,199,1719,19x11x4,3.6,705,true,2022-06-08
+285,Apple Headphone Model 285,High-quality headphones from Apple,Headphones,Apple,390,234,APPHEA285,546,915,6x6x7,3.7,688,true,2022-12-14
+286,Bose Headphone Model 286,High-quality headphones from Bose,Headphones,Bose,375,225,BOSHEA286,502,1121,19x5x3,3.6,401,true,2022-04-21
+287,Dell Laptop Model 287,High-quality laptops from Dell,Laptops,Dell,2558,1534,DELLAP287,50,196,20x12x1,4.8,398,true,2023-03-13
+288,Sony Headphone Model 288,High-quality headphones from Sony,Headphones,Sony,234,140,SONHEA288,62,838,23x17x2,4.7,727,true,2022-01-24
+289,Dell Laptop Model 289,High-quality laptops from Dell,Laptops,Dell,821,492,DELLAP289,663,1332,23x12x9,3.1,263,true,2022-01-07
+290,Amazon Tablet Model 290,High-quality tablets from Amazon,Tablets,Amazon,854,512,AMATAB290,827,1849,8x4x3,3.7,918,true,2023-10-23
+291,OnePlus Smartphone Model 291,High-quality smartphones from OnePlus,Smartphones,OnePlus,936,561,ONESMA291,280,1145,14x11x2,3.5,96,true,2023-03-12
+292,Bose Headphone Model 292,High-quality headphones from Bose,Headphones,Bose,303,181,BOSHEA292,401,731,17x8x2,3.4,716,true,2022-09-10
+293,Amazon Tablet Model 293,High-quality tablets from Amazon,Tablets,Amazon,821,492,AMATAB293,636,816,13x5x8,4.2,509,true,2023-11-25
+294,Apple Smart Watche Model 294,High-quality smart watches from Apple,Smart Watches,Apple,479,287,APPSMA294,178,1562,19x15x4,3.2,695,true,2023-04-21
+295,Microsoft Tablet Model 295,High-quality tablets from Microsoft,Tablets,Microsoft,1081,648,MICTAB295,861,130,12x13x3,4.9,488,true,2022-06-21
+296,Apple Tablet Model 296,High-quality tablets from Apple,Tablets,Apple,577,346,APPTAB296,642,482,5x9x7,4.4,314,true,2023-05-04
+297,Apple Tablet Model 297,High-quality tablets from Apple,Tablets,Apple,280,168,APPTAB297,873,745,21x15x2,4.1,774,true,2023-09-13
+298,Google Smartphone Model 298,High-quality smartphones from Google,Smartphones,Google,586,351,GOOSMA298,992,217,5x3x1,3.7,771,true,2023-01-16
+299,Fitbit Smart Watche Model 299,High-quality smart watches from Fitbit,Smart Watches,Fitbit,581,348,FITSMA299,66,191,20x8x6,3.1,310,true,2022-09-03
+300,Apple Laptop Model 300,High-quality laptops from Apple,Laptops,Apple,1518,910,APPLAP300,1045,360,24x8x5,4.7,152,false,2023-10-08
+301,Samsung Tablet Model 301,High-quality tablets from Samsung,Tablets,Samsung,795,477,SAMTAB301,344,1287,11x3x1,4.6,492,false,2022-12-23
+302,Garmin Smart Watche Model 302,High-quality smart watches from Garmin,Smart Watches,Garmin,296,177,GARSMA302,724,1220,10x15x2,4.9,501,true,2023-04-10
+303,Bose Headphone Model 303,High-quality headphones from Bose,Headphones,Bose,60,36,BOSHEA303,428,1293,23x3x4,3.9,980,true,2022-08-15
+304,OnePlus Smartphone Model 304,High-quality smartphones from OnePlus,Smartphones,OnePlus,518,310,ONESMA304,934,1910,12x11x9,4.8,528,true,2022-01-03
+305,Fitbit Smart Watche Model 305,High-quality smart watches from Fitbit,Smart Watches,Fitbit,782,469,FITSMA305,375,1655,21x7x7,3.8,330,true,2023-11-05
+306,Fitbit Smart Watche Model 306,High-quality smart watches from Fitbit,Smart Watches,Fitbit,489,293,FITSMA306,877,1794,20x4x4,4.2,124,false,2023-04-14
+307,Google Smartphone Model 307,High-quality smartphones from Google,Smartphones,Google,896,537,GOOSMA307,614,609,22x13x8,4.9,623,true,2022-12-15
+308,Amazon Tablet Model 308,High-quality tablets from Amazon,Tablets,Amazon,805,483,AMATAB308,818,1785,15x6x9,4.6,342,true,2022-12-10
+309,Samsung Tablet Model 309,High-quality tablets from Samsung,Tablets,Samsung,864,518,SAMTAB309,697,333,14x3x5,3.2,214,true,2023-05-31
+310,Microsoft Tablet Model 310,High-quality tablets from Microsoft,Tablets,Microsoft,935,561,MICTAB310,143,2077,6x13x1,4.0,32,true,2022-09-04
+311,Garmin Smart Watche Model 311,High-quality smart watches from Garmin,Smart Watches,Garmin,555,333,GARSMA311,954,1189,11x11x8,4.5,238,false,2023-09-23
+312,Apple Smart Watche Model 312,High-quality smart watches from Apple,Smart Watches,Apple,672,403,APPSMA312,359,330,11x13x5,4.8,371,false,2023-08-26
+313,Garmin Smart Watche Model 313,High-quality smart watches from Garmin,Smart Watches,Garmin,494,296,GARSMA313,878,1324,9x7x1,3.8,333,true,2022-10-10
+314,Fitbit Smart Watche Model 314,High-quality smart watches from Fitbit,Smart Watches,Fitbit,257,154,FITSMA314,587,1066,19x7x6,3.3,517,true,2022-09-12
+315,Samsung Tablet Model 315,High-quality tablets from Samsung,Tablets,Samsung,694,416,SAMTAB315,1028,1701,13x9x10,5.0,618,true,2023-07-12
+316,Sennheiser Headphone Model 316,High-quality headphones from Sennheiser,Headphones,Sennheiser,161,96,SENHEA316,214,1104,8x4x7,3.1,310,true,2022-06-08
+317,Dell Laptop Model 317,High-quality laptops from Dell,Laptops,Dell,1546,927,DELLAP317,568,936,24x15x2,4.7,616,true,2022-01-14
+318,OnePlus Smartphone Model 318,High-quality smartphones from OnePlus,Smartphones,OnePlus,579,347,ONESMA318,335,758,12x6x7,4.3,293,true,2023-11-08
+319,Fitbit Smart Watche Model 319,High-quality smart watches from Fitbit,Smart Watches,Fitbit,590,354,FITSMA319,649,1108,23x14x4,3.8,822,true,2023-11-12
+320,Apple Smartphone Model 320,High-quality smartphones from Apple,Smartphones,Apple,1129,677,APPSMA320,389,987,17x6x7,3.9,479,true,2022-12-11
+321,Garmin Smart Watche Model 321,High-quality smart watches from Garmin,Smart Watches,Garmin,524,314,GARSMA321,342,903,9x6x6,3.2,251,true,2022-02-09
+322,Fitbit Smart Watche Model 322,High-quality smart watches from Fitbit,Smart Watches,Fitbit,163,97,FITSMA322,284,185,18x5x5,4.5,529,true,2023-02-03
+323,Google Smartphone Model 323,High-quality smartphones from Google,Smartphones,Google,563,337,GOOSMA323,675,1929,23x8x8,3.7,33,true,2023-12-15
+324,Samsung Tablet Model 324,High-quality tablets from Samsung,Tablets,Samsung,265,159,SAMTAB324,498,345,21x17x4,4.9,130,true,2022-04-26
+325,Apple Tablet Model 325,High-quality tablets from Apple,Tablets,Apple,848,508,APPTAB325,308,866,12x4x9,4.8,700,true,2023-12-07
+326,Samsung Smartphone Model 326,High-quality smartphones from Samsung,Smartphones,Samsung,777,466,SAMSMA326,397,1137,15x13x1,4.2,476,true,2023-01-01
+327,Sennheiser Headphone Model 327,High-quality headphones from Sennheiser,Headphones,Sennheiser,152,91,SENHEA327,340,213,7x13x5,4.7,239,true,2022-05-11
+328,Amazon Tablet Model 328,High-quality tablets from Amazon,Tablets,Amazon,917,550,AMATAB328,788,1660,13x5x2,4.0,861,true,2023-08-23
+329,Sennheiser Headphone Model 329,High-quality headphones from Sennheiser,Headphones,Sennheiser,179,107,SENHEA329,375,1469,9x9x3,4.6,971,true,2023-07-04
+330,Samsung Smartphone Model 330,High-quality smartphones from Samsung,Smartphones,Samsung,724,434,SAMSMA330,469,737,6x6x8,3.1,718,true,2023-02-09
+331,OnePlus Smartphone Model 331,High-quality smartphones from OnePlus,Smartphones,OnePlus,888,532,ONESMA331,620,1338,7x8x2,3.3,711,false,2022-08-11
+332,OnePlus Smartphone Model 332,High-quality smartphones from OnePlus,Smartphones,OnePlus,935,561,ONESMA332,805,2015,18x9x8,4.0,456,true,2022-08-03
+333,Apple Headphone Model 333,High-quality headphones from Apple,Headphones,Apple,104,62,APPHEA333,103,965,11x3x7,4.9,715,true,2023-07-17
+334,Apple Headphone Model 334,High-quality headphones from Apple,Headphones,Apple,389,233,APPHEA334,113,1465,13x8x3,3.5,206,true,2022-09-10
+335,OnePlus Smartphone Model 335,High-quality smartphones from OnePlus,Smartphones,OnePlus,1034,620,ONESMA335,929,1218,6x13x5,4.0,435,true,2022-10-27
+336,Samsung Smart Watche Model 336,High-quality smart watches from Samsung,Smart Watches,Samsung,678,406,SAMSMA336,65,1689,18x17x9,3.3,651,true,2023-03-03
+337,Google Smartphone Model 337,High-quality smartphones from Google,Smartphones,Google,887,532,GOOSMA337,617,842,21x3x6,3.7,471,true,2022-09-15
+338,Apple Smartphone Model 338,High-quality smartphones from Apple,Smartphones,Apple,573,343,APPSMA338,952,443,8x12x5,4.1,925,true,2022-07-16
+339,Fitbit Smart Watche Model 339,High-quality smart watches from Fitbit,Smart Watches,Fitbit,649,389,FITSMA339,301,1691,22x3x9,4.2,648,true,2022-06-27
+340,Sennheiser Headphone Model 340,High-quality headphones from Sennheiser,Headphones,Sennheiser,235,141,SENHEA340,70,1616,11x3x2,4.9,75,true,2023-11-15
+341,Apple Laptop Model 341,High-quality laptops from Apple,Laptops,Apple,967,580,APPLAP341,849,731,20x16x3,3.5,106,true,2022-01-11
+342,Garmin Smart Watche Model 342,High-quality smart watches from Garmin,Smart Watches,Garmin,251,150,GARSMA342,307,712,24x11x3,4.3,744,true,2023-02-02
+343,Apple Smart Watche Model 343,High-quality smart watches from Apple,Smart Watches,Apple,726,435,APPSMA343,736,693,13x16x10,4.7,707,true,2023-06-02
+344,Sony Headphone Model 344,High-quality headphones from Sony,Headphones,Sony,318,190,SONHEA344,455,722,11x16x10,3.7,440,true,2023-03-13
+345,Samsung Smartphone Model 345,High-quality smartphones from Samsung,Smartphones,Samsung,553,331,SAMSMA345,134,485,18x8x5,4.4,707,true,2022-11-04
+346,Sony Headphone Model 346,High-quality headphones from Sony,Headphones,Sony,102,61,SONHEA346,219,923,8x17x9,4.0,297,true,2023-01-03
+347,Bose Headphone Model 347,High-quality headphones from Bose,Headphones,Bose,204,122,BOSHEA347,538,1538,11x15x4,3.2,552,true,2023-12-11
+348,Apple Smartphone Model 348,High-quality smartphones from Apple,Smartphones,Apple,766,459,APPSMA348,746,1338,22x5x7,4.8,820,true,2023-04-14
+349,Samsung Smartphone Model 349,High-quality smartphones from Samsung,Smartphones,Samsung,1041,624,SAMSMA349,90,1116,20x8x3,4.7,1001,true,2022-05-22
+350,Lenovo Laptop Model 350,High-quality laptops from Lenovo,Laptops,Lenovo,1834,1100,LENLAP350,260,1015,22x6x2,4.9,201,true,2022-01-25
+351,Samsung Tablet Model 351,High-quality tablets from Samsung,Tablets,Samsung,711,426,SAMTAB351,122,209,9x13x2,3.9,748,true,2022-11-21
+352,Samsung Tablet Model 352,High-quality tablets from Samsung,Tablets,Samsung,1002,601,SAMTAB352,352,520,18x17x7,4.9,517,true,2023-06-05
+353,Google Smartphone Model 353,High-quality smartphones from Google,Smartphones,Google,429,257,GOOSMA353,126,1065,12x9x7,4.2,535,true,2023-11-15
+354,Dell Laptop Model 354,High-quality laptops from Dell,Laptops,Dell,2189,1313,DELLAP354,632,239,11x6x4,4.1,537,true,2023-07-05
+355,Sennheiser Headphone Model 355,High-quality headphones from Sennheiser,Headphones,Sennheiser,94,56,SENHEA355,547,1339,22x11x10,4.9,468,true,2022-07-09
+356,Sennheiser Headphone Model 356,High-quality headphones from Sennheiser,Headphones,Sennheiser,209,125,SENHEA356,466,113,21x11x7,5.0,316,true,2022-11-02
+357,Apple Smartphone Model 357,High-quality smartphones from Apple,Smartphones,Apple,775,465,APPSMA357,189,160,17x12x7,5.0,375,true,2022-06-25
+358,Lenovo Laptop Model 358,High-quality laptops from Lenovo,Laptops,Lenovo,2415,1449,LENLAP358,834,1757,19x15x10,3.1,351,true,2022-09-20
+359,Google Smartphone Model 359,High-quality smartphones from Google,Smartphones,Google,416,249,GOOSMA359,177,1002,16x11x10,4.8,434,false,2023-04-23
+360,Amazon Tablet Model 360,High-quality tablets from Amazon,Tablets,Amazon,805,483,AMATAB360,615,245,18x6x1,3.2,237,true,2022-07-12
+361,Amazon Tablet Model 361,High-quality tablets from Amazon,Tablets,Amazon,854,512,AMATAB361,512,1475,10x12x9,3.4,827,true,2022-08-08
+362,OnePlus Smartphone Model 362,High-quality smartphones from OnePlus,Smartphones,OnePlus,528,316,ONESMA362,673,123,16x12x7,3.2,506,true,2022-03-24
+363,Apple Laptop Model 363,High-quality laptops from Apple,Laptops,Apple,600,360,APPLAP363,640,970,11x6x9,3.5,106,true,2022-07-09
+364,Lenovo Laptop Model 364,High-quality laptops from Lenovo,Laptops,Lenovo,1989,1193,LENLAP364,480,1910,10x12x5,4.4,392,true,2023-10-14
+365,HP Laptop Model 365,High-quality laptops from HP,Laptops,HP,1865,1119,HPLAP365,755,261,11x14x10,3.4,834,true,2023-06-22
+366,Apple Laptop Model 366,High-quality laptops from Apple,Laptops,Apple,794,476,APPLAP366,282,1483,24x11x2,4.0,980,true,2023-02-17
+367,Sennheiser Headphone Model 367,High-quality headphones from Sennheiser,Headphones,Sennheiser,110,66,SENHEA367,936,1349,24x17x4,4.2,405,true,2023-06-30
+368,HP Laptop Model 368,High-quality laptops from HP,Laptops,HP,1576,945,HPLAP368,535,124,5x11x6,3.7,849,true,2023-12-07
+369,Microsoft Tablet Model 369,High-quality tablets from Microsoft,Tablets,Microsoft,702,421,MICTAB369,54,739,23x8x2,4.7,81,true,2022-02-19
+370,Apple Smart Watche Model 370,High-quality smart watches from Apple,Smart Watches,Apple,177,106,APPSMA370,917,667,7x15x10,4.5,343,true,2022-10-26
+371,Google Smartphone Model 371,High-quality smartphones from Google,Smartphones,Google,1254,752,GOOSMA371,671,946,12x4x6,3.7,144,true,2023-06-01
+372,Apple Laptop Model 372,High-quality laptops from Apple,Laptops,Apple,571,342,APPLAP372,510,1008,12x15x9,4.7,546,true,2022-09-04
+373,HP Laptop Model 373,High-quality laptops from HP,Laptops,HP,2239,1343,HPLAP373,332,2065,9x17x7,4.3,867,true,2023-04-16
+374,Fitbit Smart Watche Model 374,High-quality smart watches from Fitbit,Smart Watches,Fitbit,550,330,FITSMA374,568,1892,23x8x4,3.8,791,true,2022-01-27
+375,Fitbit Smart Watche Model 375,High-quality smart watches from Fitbit,Smart Watches,Fitbit,509,305,FITSMA375,637,336,24x4x4,3.3,624,true,2022-04-25
+376,HP Laptop Model 376,High-quality laptops from HP,Laptops,HP,1098,658,HPLAP376,307,667,18x8x3,3.8,812,true,2022-07-06
+377,Bose Headphone Model 377,High-quality headphones from Bose,Headphones,Bose,329,197,BOSHEA377,318,1514,21x17x3,4.2,100,true,2022-07-20
+378,Samsung Tablet Model 378,High-quality tablets from Samsung,Tablets,Samsung,795,477,SAMTAB378,698,576,20x17x9,3.5,365,true,2022-01-16
+379,Fitbit Smart Watche Model 379,High-quality smart watches from Fitbit,Smart Watches,Fitbit,645,387,FITSMA379,448,157,12x5x10,4.4,143,true,2022-08-18
+380,Apple Laptop Model 380,High-quality laptops from Apple,Laptops,Apple,1603,961,APPLAP380,66,1493,24x6x7,4.1,339,true,2022-09-14
+381,HP Laptop Model 381,High-quality laptops from HP,Laptops,HP,1501,900,HPLAP381,548,1070,20x17x5,3.2,347,true,2022-04-06
+382,Lenovo Laptop Model 382,High-quality laptops from Lenovo,Laptops,Lenovo,2558,1534,LENLAP382,897,840,20x9x1,4.9,161,true,2023-12-23
+383,Samsung Tablet Model 383,High-quality tablets from Samsung,Tablets,Samsung,1082,649,SAMTAB383,1031,231,14x16x4,4.2,199,true,2023-03-10
+384,HP Laptop Model 384,High-quality laptops from HP,Laptops,HP,2852,1711,HPLAP384,659,1473,15x15x4,5.0,879,false,2023-06-24
+385,Bose Headphone Model 385,High-quality headphones from Bose,Headphones,Bose,225,135,BOSHEA385,72,130,20x11x6,4.1,423,false,2022-11-16
+386,Fitbit Smart Watche Model 386,High-quality smart watches from Fitbit,Smart Watches,Fitbit,328,196,FITSMA386,733,1638,14x3x4,3.4,831,true,2022-03-10
+387,Dell Laptop Model 387,High-quality laptops from Dell,Laptops,Dell,1483,889,DELLAP387,453,166,11x5x2,3.3,992,true,2023-12-09
+388,HP Laptop Model 388,High-quality laptops from HP,Laptops,HP,849,509,HPLAP388,171,708,7x9x7,3.7,849,true,2022-10-02
+389,Apple Headphone Model 389,High-quality headphones from Apple,Headphones,Apple,61,36,APPHEA389,927,1710,14x8x8,3.8,492,true,2023-02-27
+390,Lenovo Laptop Model 390,High-quality laptops from Lenovo,Laptops,Lenovo,906,543,LENLAP390,1007,2057,6x6x10,4.7,147,true,2022-07-07
+391,Google Smartphone Model 391,High-quality smartphones from Google,Smartphones,Google,533,319,GOOSMA391,525,476,20x6x4,4.5,573,true,2022-11-04
+392,OnePlus Smartphone Model 392,High-quality smartphones from OnePlus,Smartphones,OnePlus,1254,752,ONESMA392,772,596,7x8x4,4.2,927,true,2023-12-14
+393,Apple Tablet Model 393,High-quality tablets from Apple,Tablets,Apple,247,148,APPTAB393,734,183,14x13x9,4.5,995,true,2022-01-23
+394,Sony Headphone Model 394,High-quality headphones from Sony,Headphones,Sony,297,178,SONHEA394,551,923,23x6x7,4.4,156,true,2023-05-11
+395,Sennheiser Headphone Model 395,High-quality headphones from Sennheiser,Headphones,Sennheiser,198,118,SENHEA395,714,1661,9x8x9,3.4,191,true,2022-06-30
+396,HP Laptop Model 396,High-quality laptops from HP,Laptops,HP,2551,1530,HPLAP396,432,1282,20x8x3,4.4,146,true,2023-04-23
+397,Lenovo Laptop Model 397,High-quality laptops from Lenovo,Laptops,Lenovo,2980,1788,LENLAP397,191,1698,20x14x8,3.1,87,true,2023-10-18
+398,Dell Laptop Model 398,High-quality laptops from Dell,Laptops,Dell,2186,1311,DELLAP398,523,816,23x4x4,3.4,410,true,2023-09-13
+399,Samsung Smartphone Model 399,High-quality smartphones from Samsung,Smartphones,Samsung,547,328,SAMSMA399,159,909,13x4x5,4.0,501,true,2022-11-25
+400,Apple Tablet Model 400,High-quality tablets from Apple,Tablets,Apple,164,98,APPTAB400,970,377,18x15x9,3.7,55,false,2023-08-21
+401,OnePlus Smartphone Model 401,High-quality smartphones from OnePlus,Smartphones,OnePlus,917,550,ONESMA401,172,1836,15x15x9,4.2,627,true,2022-04-07
+402,Amazon Tablet Model 402,High-quality tablets from Amazon,Tablets,Amazon,274,164,AMATAB402,478,643,12x8x9,4.0,865,true,2022-11-08
+403,Lenovo Laptop Model 403,High-quality laptops from Lenovo,Laptops,Lenovo,1164,698,LENLAP403,242,652,18x4x6,4.4,813,true,2022-11-13
+404,Dell Laptop Model 404,High-quality laptops from Dell,Laptops,Dell,1932,1159,DELLAP404,82,1243,23x9x4,4.8,164,true,2022-06-03
+405,Samsung Tablet Model 405,High-quality tablets from Samsung,Tablets,Samsung,649,389,SAMTAB405,922,986,5x3x8,4.5,503,true,2022-10-31
+406,Amazon Tablet Model 406,High-quality tablets from Amazon,Tablets,Amazon,1082,649,AMATAB406,477,1996,8x8x6,4.0,571,true,2022-05-19
+407,Google Smartphone Model 407,High-quality smartphones from Google,Smartphones,Google,799,479,GOOSMA407,382,606,22x5x3,4.5,707,true,2023-01-25
+408,Apple Laptop Model 408,High-quality laptops from Apple,Laptops,Apple,823,493,APPLAP408,796,1700,12x13x7,3.9,576,true,2022-07-22
+409,Fitbit Smart Watche Model 409,High-quality smart watches from Fitbit,Smart Watches,Fitbit,640,384,FITSMA409,240,847,11x9x7,3.8,582,true,2023-08-03
+410,Microsoft Tablet Model 410,High-quality tablets from Microsoft,Tablets,Microsoft,449,269,MICTAB410,191,1885,19x7x6,3.9,247,true,2023-02-20
+411,Sony Headphone Model 411,High-quality headphones from Sony,Headphones,Sony,74,44,SONHEA411,447,1327,18x15x2,3.2,517,true,2022-01-20
+412,Apple Laptop Model 412,High-quality laptops from Apple,Laptops,Apple,2970,1782,APPLAP412,863,1763,10x5x4,4.8,817,true,2022-09-16
+413,Sony Headphone Model 413,High-quality headphones from Sony,Headphones,Sony,236,141,SONHEA413,435,340,5x4x10,4.1,130,true,2023-01-16
+414,Apple Headphone Model 414,High-quality headphones from Apple,Headphones,Apple,354,212,APPHEA414,220,953,22x13x2,4.3,147,true,2022-12-12
+415,Fitbit Smart Watche Model 415,High-quality smart watches from Fitbit,Smart Watches,Fitbit,199,119,FITSMA415,255,750,12x15x8,3.8,354,true,2022-09-13
+416,Apple Laptop Model 416,High-quality laptops from Apple,Laptops,Apple,2137,1282,APPLAP416,629,905,17x17x9,3.1,449,true,2023-02-14
+417,Samsung Smartphone Model 417,High-quality smartphones from Samsung,Smartphones,Samsung,303,181,SAMSMA417,479,866,7x17x5,4.3,340,true,2022-09-18
+418,Fitbit Smart Watche Model 418,High-quality smart watches from Fitbit,Smart Watches,Fitbit,681,408,FITSMA418,817,489,20x13x4,3.7,260,false,2022-09-10
+419,Lenovo Laptop Model 419,High-quality laptops from Lenovo,Laptops,Lenovo,2264,1358,LENLAP419,1040,593,7x14x2,4.6,149,true,2023-01-03
+420,Amazon Tablet Model 420,High-quality tablets from Amazon,Tablets,Amazon,348,208,AMATAB420,992,1257,19x10x8,4.5,53,true,2022-06-21
+421,Garmin Smart Watche Model 421,High-quality smart watches from Garmin,Smart Watches,Garmin,432,259,GARSMA421,859,899,5x14x10,3.3,204,true,2022-04-24
+422,Amazon Tablet Model 422,High-quality tablets from Amazon,Tablets,Amazon,474,284,AMATAB422,372,1608,11x14x6,4.9,701,true,2023-10-03
+423,Dell Laptop Model 423,High-quality laptops from Dell,Laptops,Dell,2571,1542,DELLAP423,895,369,24x15x2,3.7,759,true,2022-08-01
+424,Apple Laptop Model 424,High-quality laptops from Apple,Laptops,Apple,1686,1011,APPLAP424,176,1561,24x11x5,3.9,852,true,2023-07-02
+425,Apple Tablet Model 425,High-quality tablets from Apple,Tablets,Apple,318,190,APPTAB425,357,1265,11x14x2,4.7,987,true,2023-07-20
+426,Apple Headphone Model 426,High-quality headphones from Apple,Headphones,Apple,67,40,APPHEA426,530,835,14x3x7,3.0,485,true,2023-11-30
+427,Samsung Smart Watche Model 427,High-quality smart watches from Samsung,Smart Watches,Samsung,546,327,SAMSMA427,451,1769,18x13x3,3.5,227,true,2022-08-12
+428,Apple Tablet Model 428,High-quality tablets from Apple,Tablets,Apple,679,407,APPTAB428,245,640,5x17x5,4.0,31,true,2023-12-21
+429,Apple Smartphone Model 429,High-quality smartphones from Apple,Smartphones,Apple,422,253,APPSMA429,247,141,20x7x3,4.1,710,true,2022-04-21
+430,Dell Laptop Model 430,High-quality laptops from Dell,Laptops,Dell,2335,1401,DELLAP430,974,1531,22x6x10,3.2,1006,true,2023-03-16
+431,Apple Smartphone Model 431,High-quality smartphones from Apple,Smartphones,Apple,1072,643,APPSMA431,597,178,19x8x10,4.4,75,true,2022-12-21
+432,Apple Laptop Model 432,High-quality laptops from Apple,Laptops,Apple,2073,1243,APPLAP432,936,1452,10x5x3,3.1,476,true,2023-02-16
+433,Sony Headphone Model 433,High-quality headphones from Sony,Headphones,Sony,190,114,SONHEA433,66,978,12x3x2,3.1,173,false,2023-02-11
+434,Apple Smartphone Model 434,High-quality smartphones from Apple,Smartphones,Apple,1043,625,APPSMA434,382,1263,11x5x3,3.4,800,true,2022-12-13
+435,Apple Laptop Model 435,High-quality laptops from Apple,Laptops,Apple,2323,1393,APPLAP435,876,146,13x11x7,4.5,450,true,2022-01-08
+436,Apple Tablet Model 436,High-quality tablets from Apple,Tablets,Apple,162,97,APPTAB436,268,1471,10x12x3,3.4,474,true,2022-10-16
+437,Apple Headphone Model 437,High-quality headphones from Apple,Headphones,Apple,396,237,APPHEA437,750,1081,18x17x9,3.8,744,true,2022-07-05
+438,Sennheiser Headphone Model 438,High-quality headphones from Sennheiser,Headphones,Sennheiser,230,138,SENHEA438,713,666,13x9x9,5.0,930,false,2022-02-20
+439,Samsung Smart Watche Model 439,High-quality smart watches from Samsung,Smart Watches,Samsung,639,383,SAMSMA439,413,469,23x6x5,3.8,997,true,2023-06-19
+440,Fitbit Smart Watche Model 440,High-quality smart watches from Fitbit,Smart Watches,Fitbit,552,331,FITSMA440,993,1761,6x12x4,4.1,306,true,2023-09-13
+441,Apple Smart Watche Model 441,High-quality smart watches from Apple,Smart Watches,Apple,100,60,APPSMA441,151,223,22x17x1,4.7,27,true,2022-07-14
+442,Fitbit Smart Watche Model 442,High-quality smart watches from Fitbit,Smart Watches,Fitbit,686,411,FITSMA442,878,1210,14x13x2,4.4,503,true,2023-05-24
+443,Lenovo Laptop Model 443,High-quality laptops from Lenovo,Laptops,Lenovo,2911,1746,LENLAP443,911,1110,21x13x2,4.4,593,false,2023-03-26
+444,Fitbit Smart Watche Model 444,High-quality smart watches from Fitbit,Smart Watches,Fitbit,151,90,FITSMA444,920,1263,18x8x7,4.8,984,true,2023-12-27
+445,Apple Tablet Model 445,High-quality tablets from Apple,Tablets,Apple,981,588,APPTAB445,289,1470,11x15x10,4.2,441,true,2023-03-01
+446,Samsung Smartphone Model 446,High-quality smartphones from Samsung,Smartphones,Samsung,564,338,SAMSMA446,878,1949,16x7x2,4.4,294,true,2023-02-07
+447,Samsung Tablet Model 447,High-quality tablets from Samsung,Tablets,Samsung,259,155,SAMTAB447,833,1236,15x7x10,4.2,93,true,2022-05-07
+448,Sennheiser Headphone Model 448,High-quality headphones from Sennheiser,Headphones,Sennheiser,82,49,SENHEA448,887,1367,9x3x4,4.4,971,true,2022-06-05
+449,Google Smartphone Model 449,High-quality smartphones from Google,Smartphones,Google,674,404,GOOSMA449,502,366,19x6x8,4.9,727,true,2022-06-17
+450,Google Smartphone Model 450,High-quality smartphones from Google,Smartphones,Google,1119,671,GOOSMA450,867,170,21x3x6,4.6,631,true,2022-05-02
+451,Samsung Smartphone Model 451,High-quality smartphones from Samsung,Smartphones,Samsung,672,403,SAMSMA451,972,1358,8x3x4,4.3,899,true,2023-08-07
+452,Apple Smartphone Model 452,High-quality smartphones from Apple,Smartphones,Apple,575,345,APPSMA452,914,1142,15x4x3,3.8,228,false,2023-04-14
+453,Apple Smartphone Model 453,High-quality smartphones from Apple,Smartphones,Apple,923,553,APPSMA453,313,1234,9x5x7,4.2,904,true,2023-07-24
+454,Apple Tablet Model 454,High-quality tablets from Apple,Tablets,Apple,858,514,APPTAB454,482,375,18x16x9,3.7,434,true,2022-08-04
+455,Bose Headphone Model 455,High-quality headphones from Bose,Headphones,Bose,157,94,BOSHEA455,486,1864,11x11x2,4.4,818,true,2022-02-12
+456,Garmin Smart Watche Model 456,High-quality smart watches from Garmin,Smart Watches,Garmin,563,337,GARSMA456,647,960,21x15x3,5.0,122,true,2022-05-16
+457,Apple Tablet Model 457,High-quality tablets from Apple,Tablets,Apple,322,193,APPTAB457,772,127,5x6x5,4.8,823,true,2023-11-20
+458,Fitbit Smart Watche Model 458,High-quality smart watches from Fitbit,Smart Watches,Fitbit,672,403,FITSMA458,916,1818,10x16x10,4.3,366,true,2022-04-26
+459,Lenovo Laptop Model 459,High-quality laptops from Lenovo,Laptops,Lenovo,1429,857,LENLAP459,245,1039,13x15x4,4.6,729,true,2022-10-24
+460,Amazon Tablet Model 460,High-quality tablets from Amazon,Tablets,Amazon,544,326,AMATAB460,530,1116,21x5x1,4.7,777,true,2023-03-19
+461,Sennheiser Headphone Model 461,High-quality headphones from Sennheiser,Headphones,Sennheiser,261,156,SENHEA461,616,1446,12x7x5,3.1,28,true,2023-10-03
+462,Sennheiser Headphone Model 462,High-quality headphones from Sennheiser,Headphones,Sennheiser,94,56,SENHEA462,850,292,9x14x2,3.3,997,true,2023-02-20
+463,Amazon Tablet Model 463,High-quality tablets from Amazon,Tablets,Amazon,355,213,AMATAB463,237,1305,15x7x7,4.2,829,true,2022-01-18
+464,Google Smartphone Model 464,High-quality smartphones from Google,Smartphones,Google,1021,612,GOOSMA464,931,1293,17x3x5,4.1,161,false,2023-05-12
+465,Samsung Smart Watche Model 465,High-quality smart watches from Samsung,Smart Watches,Samsung,723,433,SAMSMA465,231,134,15x9x9,4.3,319,true,2023-01-16
+466,Samsung Smart Watche Model 466,High-quality smart watches from Samsung,Smart Watches,Samsung,146,87,SAMSMA466,797,128,20x17x1,3.1,203,true,2023-11-12
+467,OnePlus Smartphone Model 467,High-quality smartphones from OnePlus,Smartphones,OnePlus,751,450,ONESMA467,539,129,18x14x5,4.4,226,false,2023-08-10
+468,Lenovo Laptop Model 468,High-quality laptops from Lenovo,Laptops,Lenovo,2078,1246,LENLAP468,968,154,17x16x7,3.8,313,false,2023-04-22
+469,Apple Smart Watche Model 469,High-quality smart watches from Apple,Smart Watches,Apple,760,456,APPSMA469,144,1612,24x10x7,4.3,135,true,2022-06-20
+470,HP Laptop Model 470,High-quality laptops from HP,Laptops,HP,2768,1660,HPLAP470,294,1864,16x9x9,3.7,279,true,2022-01-20
+471,Samsung Smartphone Model 471,High-quality smartphones from Samsung,Smartphones,Samsung,682,409,SAMSMA471,974,1912,13x11x10,3.6,290,true,2022-11-30
+472,Apple Headphone Model 472,High-quality headphones from Apple,Headphones,Apple,258,154,APPHEA472,887,1134,8x16x6,4.4,387,true,2022-02-26
+473,OnePlus Smartphone Model 473,High-quality smartphones from OnePlus,Smartphones,OnePlus,405,243,ONESMA473,975,1786,10x6x5,5.0,213,true,2023-11-11
+474,Apple Headphone Model 474,High-quality headphones from Apple,Headphones,Apple,155,93,APPHEA474,904,2064,21x15x1,3.5,649,true,2023-10-16
+475,Lenovo Laptop Model 475,High-quality laptops from Lenovo,Laptops,Lenovo,574,344,LENLAP475,402,1771,18x7x3,4.4,420,true,2022-06-16
+476,Fitbit Smart Watche Model 476,High-quality smart watches from Fitbit,Smart Watches,Fitbit,529,317,FITSMA476,465,233,8x17x9,5.0,953,true,2022-04-02
+477,Dell Laptop Model 477,High-quality laptops from Dell,Laptops,Dell,1796,1077,DELLAP477,925,594,13x4x3,3.7,556,true,2022-10-18
+478,Apple Tablet Model 478,High-quality tablets from Apple,Tablets,Apple,380,228,APPTAB478,476,654,7x7x2,4.9,237,true,2023-08-18
+479,OnePlus Smartphone Model 479,High-quality smartphones from OnePlus,Smartphones,OnePlus,621,372,ONESMA479,959,1222,23x13x1,4.9,916,true,2022-06-08
+480,Apple Tablet Model 480,High-quality tablets from Apple,Tablets,Apple,661,396,APPTAB480,833,325,15x16x1,3.2,640,true,2022-01-14
+481,Apple Tablet Model 481,High-quality tablets from Apple,Tablets,Apple,653,391,APPTAB481,646,119,10x16x4,3.4,145,true,2023-03-23
+482,Samsung Smart Watche Model 482,High-quality smart watches from Samsung,Smart Watches,Samsung,541,324,SAMSMA482,434,918,11x6x6,3.9,904,false,2023-09-25
+483,Apple Headphone Model 483,High-quality headphones from Apple,Headphones,Apple,238,142,APPHEA483,590,1307,17x17x7,3.1,127,true,2023-02-26
+484,Bose Headphone Model 484,High-quality headphones from Bose,Headphones,Bose,54,32,BOSHEA484,590,1872,5x11x4,4.8,38,true,2023-08-11
+485,Apple Laptop Model 485,High-quality laptops from Apple,Laptops,Apple,609,365,APPLAP485,396,1048,21x3x3,3.1,886,true,2022-02-23
+486,OnePlus Smartphone Model 486,High-quality smartphones from OnePlus,Smartphones,OnePlus,558,334,ONESMA486,725,2078,11x5x2,3.6,498,true,2023-10-31
+487,Samsung Tablet Model 487,High-quality tablets from Samsung,Tablets,Samsung,197,118,SAMTAB487,278,786,9x8x2,3.9,991,true,2022-10-05
+488,Dell Laptop Model 488,High-quality laptops from Dell,Laptops,Dell,1575,945,DELLAP488,894,1985,8x5x1,4.1,643,false,2022-08-26
+489,OnePlus Smartphone Model 489,High-quality smartphones from OnePlus,Smartphones,OnePlus,1004,602,ONESMA489,666,1636,18x5x7,3.4,472,false,2022-07-25
+490,Google Smartphone Model 490,High-quality smartphones from Google,Smartphones,Google,433,259,GOOSMA490,772,1748,6x17x6,4.5,674,true,2022-07-20
+491,Garmin Smart Watche Model 491,High-quality smart watches from Garmin,Smart Watches,Garmin,244,146,GARSMA491,244,530,22x8x1,3.1,910,true,2022-06-07
+492,Apple Headphone Model 492,High-quality headphones from Apple,Headphones,Apple,387,232,APPHEA492,849,1625,15x4x1,3.5,738,true,2023-04-27
+493,Lenovo Laptop Model 493,High-quality laptops from Lenovo,Laptops,Lenovo,1641,984,LENLAP493,244,232,12x10x1,4.9,792,true,2023-10-12
+494,Microsoft Tablet Model 494,High-quality tablets from Microsoft,Tablets,Microsoft,450,270,MICTAB494,898,176,6x8x8,3.5,309,true,2022-04-08
+495,Apple Smart Watche Model 495,High-quality smart watches from Apple,Smart Watches,Apple,403,241,APPSMA495,344,794,17x7x3,4.6,773,true,2023-09-10
+496,Sennheiser Headphone Model 496,High-quality headphones from Sennheiser,Headphones,Sennheiser,49,29,SENHEA496,1004,1577,11x14x3,4.3,640,true,2023-05-05
+497,Fitbit Smart Watche Model 497,High-quality smart watches from Fitbit,Smart Watches,Fitbit,339,203,FITSMA497,376,1229,16x17x2,4.4,589,true,2022-10-16
+498,Google Smartphone Model 498,High-quality smartphones from Google,Smartphones,Google,586,351,GOOSMA498,432,1895,13x10x10,4.3,26,true,2023-10-02
+499,Lenovo Laptop Model 499,High-quality laptops from Lenovo,Laptops,Lenovo,1505,903,LENLAP499,744,524,5x6x7,4.1,929,true,2023-02-09
+500,Bose Headphone Model 500,High-quality headphones from Bose,Headphones,Bose,132,79,BOSHEA500,968,2086,6x15x6,3.9,809,false,2023-02-15

@@ -1,0 +1,51 @@
+id,name,type,start_date,end_date,budget,spent,impressions,clicks,conversions,status
+1,Email Campaign 1,Content Marketing,2022-03-08,2022-04-30,35554,2543,508336,16272,37,Completed
+2,Influencer Campaign 2,PPC,2022-07-17,2022-09-15,39172,35663,555830,50268,489,Paused
+3,Influencer Campaign 3,Social Media,2022-07-09,2022-07-17,20419,35039,253623,41231,985,Paused
+4,Content Marketing Campaign 4,PPC,2022-08-08,2022-10-14,44502,25258,614845,34676,86,Completed
+5,Email Campaign 5,Influencer,2023-02-05,2023-04-30,23028,26511,480130,36524,875,Paused
+6,Influencer Campaign 6,Influencer,2022-10-17,2022-11-16,30893,14372,731210,34326,896,Completed
+7,Social Media Campaign 7,Influencer,2023-08-18,2023-10-23,41586,8665,327616,5371,577,Paused
+8,Content Marketing Campaign 8,Content Marketing,2023-08-10,2023-08-27,54692,3525,212006,28224,245,Paused
+9,Influencer Campaign 9,Social Media,2023-10-17,2023-12-14,29097,42518,125259,40920,162,Paused
+10,Social Media Campaign 10,Influencer,2023-09-01,2023-11-26,26086,33014,825411,24637,660,Paused
+11,Social Media Campaign 11,Content Marketing,2022-05-18,2022-06-19,20281,39662,495340,48598,761,Paused
+12,Social Media Campaign 12,Influencer,2022-08-23,2022-08-28,23422,24547,481350,48927,625,Completed
+13,Influencer Campaign 13,Social Media,2022-12-12,2023-01-21,49183,33444,863324,24493,310,Active
+14,Influencer Campaign 14,PPC,2022-10-05,2022-10-12,40220,25742,99492,34164,514,Completed
+15,Influencer Campaign 15,Email,2023-04-13,2023-07-11,22999,33798,724713,48371,657,Paused
+16,Content Marketing Campaign 16,Content Marketing,2023-11-12,2023-12-28,32735,28790,819343,19445,845,Active
+17,Influencer Campaign 17,Influencer,2022-05-27,2022-07-21,18895,21930,173751,6637,759,Active
+18,Content Marketing Campaign 18,Email,2022-06-27,2022-06-28,41578,30197,736624,39498,662,Active
+19,Social Media Campaign 19,Content Marketing,2022-12-27,2023-01-03,30451,26692,293072,42779,195,Paused
+20,Social Media Campaign 20,Email,2023-11-05,2023-12-10,28942,2874,511782,27942,984,Completed
+21,PPC Campaign 21,Social Media,2022-03-18,2022-04-03,53879,18045,189666,28301,416,Paused
+22,Influencer Campaign 22,Social Media,2023-07-27,2023-09-03,28937,46522,105876,25124,358,Active
+23,Social Media Campaign 23,Email,2023-08-19,2023-11-09,53415,15747,165921,35057,975,Completed
+24,Email Campaign 24,Content Marketing,2023-03-05,2023-04-04,39056,32664,181277,30316,669,Active
+25,Influencer Campaign 25,PPC,2022-12-07,2023-03-05,12350,46731,513472,20311,473,Completed
+26,Email Campaign 26,Influencer,2023-10-26,2023-11-18,6010,7632,823922,12202,443,Paused
+27,Influencer Campaign 27,Content Marketing,2022-12-31,2023-02-09,22231,44104,437046,46444,825,Active
+28,Influencer Campaign 28,PPC,2023-10-08,2023-12-29,35197,35560,612460,43204,446,Active
+29,PPC Campaign 29,Social Media,2022-07-24,2022-09-14,18815,24088,542931,5135,544,Active
+30,Influencer Campaign 30,Influencer,2022-10-24,2022-12-21,36229,2151,580013,11938,112,Completed
+31,Content Marketing Campaign 31,Influencer,2023-05-02,2023-06-10,6611,33414,72511,10641,346,Completed
+32,PPC Campaign 32,Content Marketing,2022-09-23,2022-10-31,50940,28730,941231,39564,465,Active
+33,Content Marketing Campaign 33,Email,2022-02-18,2022-05-17,35338,2125,630655,16860,814,Active
+34,PPC Campaign 34,Content Marketing,2022-03-18,2022-05-22,14750,45131,691127,16023,176,Active
+35,Influencer Campaign 35,Influencer,2022-04-16,2022-07-06,30895,3568,84531,43062,340,Active
+36,Email Campaign 36,Content Marketing,2023-05-17,2023-07-10,19860,40192,357938,25874,749,Completed
+37,Content Marketing Campaign 37,Influencer,2023-12-27,2024-02-04,16275,18780,949067,31628,715,Completed
+38,Email Campaign 38,PPC,2023-09-27,2023-11-06,19121,11836,871030,36567,543,Completed
+39,Content Marketing Campaign 39,Email,2022-12-15,2023-03-06,17298,27053,640651,50471,723,Completed
+40,Email Campaign 40,Content Marketing,2022-06-01,2022-06-18,48138,31467,59957,37188,393,Completed
+41,Influencer Campaign 41,PPC,2023-07-12,2023-07-29,15218,26134,903130,22341,488,Active
+42,Influencer Campaign 42,Influencer,2022-05-26,2022-05-27,41931,4182,913536,35083,505,Paused
+43,Social Media Campaign 43,Social Media,2022-02-05,2022-04-19,24761,9192,239406,7118,376,Completed
+44,Social Media Campaign 44,Content Marketing,2023-01-06,2023-03-20,28391,21957,51171,36502,153,Completed
+45,Content Marketing Campaign 45,Social Media,2023-01-27,2023-02-20,30965,19347,285783,17894,784,Active
+46,Email Campaign 46,Social Media,2023-06-15,2023-08-14,44312,22226,411751,43173,120,Active
+47,Social Media Campaign 47,Email,2022-04-24,2022-07-22,52432,13976,632204,42151,235,Paused
+48,Influencer Campaign 48,Influencer,2023-06-07,2023-06-26,10912,6377,68067,36863,333,Active
+49,PPC Campaign 49,Influencer,2022-04-11,2022-06-19,50376,11766,955004,3064,473,Completed
+50,Email Campaign 50,PPC,2023-02-15,2023-03-04,11558,7265,800951,20986,714,Completed
