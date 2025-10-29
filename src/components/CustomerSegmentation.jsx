@@ -23,7 +23,7 @@ import {
   PieChart,
   RefreshCw
 } from 'lucide-react';
-import { PieChart as RechartsPieChart, Cell, ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, LineChart, Line, ScatterChart, Scatter } from 'recharts';
+import { PieChart as RechartsPieChart, Pie, Cell, ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, LineChart, Line, ScatterChart, Scatter } from 'recharts';
 import { customerSegmentationService } from '../services/ai/customerSegmentation';
 
 const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
@@ -113,7 +113,16 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
           customerSegmentationService.generateCustomerInsights(mockCustomerData)
         ]);
 
-        setSegmentation(segmentationResult);
+        // Ensure segmentation result has performance data
+        const enhancedSegmentationResult = {
+          ...segmentationResult,
+          performance: segmentationResult.performance || {
+            averageSegmentSize: segmentationResult.segments ? Math.round(segmentationResult.totalCustomers / segmentationResult.segments.length) : 0,
+            quality: segmentationResult.confidence || 0.75
+          }
+        };
+
+        setSegmentation(enhancedSegmentationResult);
         setBehaviorPatterns(patternsResult);
         setChurnAnalysis(churnResult);
         setClvAnalysis(clvResult);
@@ -126,13 +135,85 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
         // Set fallback data when AI service fails
         setSegmentation({
           segments: [
-            { id: 'high_value', name: 'High Value Customers', size: 45, characteristics: ['High CLV', 'Frequent purchases'], color: '#059669' },
-            { id: 'loyal', name: 'Loyal Customers', size: 78, characteristics: ['Long tenure', 'Regular engagement'], color: '#0891b2' },
-            { id: 'at_risk', name: 'At Risk', size: 23, characteristics: ['Declining activity', 'Low engagement'], color: '#f59e0b' },
-            { id: 'new', name: 'New Customers', size: 34, characteristics: ['Recent signups', 'Exploring products'], color: '#8b5cf6' }
+            { 
+              id: 'high_value', 
+              name: 'High Value Customers', 
+              size: 45, 
+              type: 'value-tier',
+              description: 'Customers with high lifetime value and frequent purchases',
+              characteristics: { 
+                avgOrderValue: 450, 
+                loyaltyScore: 0.9,
+                avgLifetimeValue: 2500
+              }, 
+              color: '#059669',
+              strategies: [
+                'Offer premium products and services',
+                'Provide VIP customer support',
+                'Create exclusive loyalty programs'
+              ]
+            },
+            { 
+              id: 'loyal', 
+              name: 'Loyal Customers', 
+              size: 78, 
+              type: 'behavioral',
+              description: 'Long-term customers with regular engagement',
+              characteristics: { 
+                avgOrderValue: 280, 
+                loyaltyScore: 0.85,
+                avgLifetimeValue: 1800
+              }, 
+              color: '#0891b2',
+              strategies: [
+                'Reward loyalty with special discounts',
+                'Send personalized product recommendations',
+                'Invite to beta test new features'
+              ]
+            },
+            { 
+              id: 'at_risk', 
+              name: 'At Risk', 
+              size: 23, 
+              type: 'lifecycle',
+              description: 'Customers showing declining activity and low engagement',
+              characteristics: { 
+                avgOrderValue: 150, 
+                loyaltyScore: 0.3,
+                avgLifetimeValue: 600
+              }, 
+              color: '#f59e0b',
+              strategies: [
+                'Send re-engagement campaigns',
+                'Offer special comeback discounts',
+                'Gather feedback on service issues'
+              ]
+            },
+            { 
+              id: 'new', 
+              name: 'New Customers', 
+              size: 34, 
+              type: 'lifecycle',
+              description: 'Recent signups exploring products and services',
+              characteristics: { 
+                avgOrderValue: 120, 
+                loyaltyScore: 0.6,
+                avgLifetimeValue: 400
+              }, 
+              color: '#8b5cf6',
+              strategies: [
+                'Provide onboarding tutorials',
+                'Offer first-time buyer discounts',
+                'Send welcome email series'
+              ]
+            }
           ],
           totalCustomers: mockCustomerData.length,
-          confidence: 0.75
+          confidence: 0.75,
+          performance: {
+            averageSegmentSize: Math.round(mockCustomerData.length / 4),
+            quality: 0.82
+          }
         });
         
         setBehaviorPatterns({
@@ -144,21 +225,58 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
         });
         
         setChurnAnalysis({
+          summary: {
+            highRisk: 23,
+            mediumRisk: 45,
+            lowRisk: 82
+          },
           riskLevels: [
             { level: 'High Risk', count: 23, percentage: 15.3 },
             { level: 'Medium Risk', count: 45, percentage: 30.0 },
             { level: 'Low Risk', count: 82, percentage: 54.7 }
           ],
-          totalCustomers: mockCustomerData.length
+          totalCustomers: mockCustomerData.length,
+          churnRisks: Array.from({ length: 23 }, (_, i) => ({
+            customerId: `customer_${i + 1}`,
+            customerName: `Customer ${i + 1}`,
+            riskLevel: 'high',
+            riskScore: 0.7 + Math.random() * 0.3
+          })),
+          recommendations: [
+            { title: 'Implement Win-Back Campaign', description: 'Target high-risk customers with personalized offers', priority: 'high' },
+            { title: 'Improve Customer Support', description: 'Reduce response times and increase satisfaction', priority: 'medium' },
+            { title: 'Loyalty Program Enhancement', description: 'Reward frequent customers to increase retention', priority: 'medium' }
+          ]
         });
         
         setClvAnalysis({
+          summary: {
+            averageCLV: 1200,
+            averagePredictedCLV: 1450,
+            totalCustomers: 150,
+            highValueCustomers: 25
+          },
           segments: [
             { segment: 'Premium', avgCLV: 2500, count: 25 },
             { segment: 'Standard', avgCLV: 850, count: 95 },
             { segment: 'Basic', avgCLV: 320, count: 30 }
           ],
-          overallAvgCLV: 1200
+          overallAvgCLV: 1200,
+          clvAnalysis: Array.from({ length: 50 }, (_, i) => ({
+            customerId: `customer_${i + 1}`,
+            customerName: `Customer ${i + 1}`,
+            currentCLV: 500 + Math.random() * 2000,
+            predictedCLV: 600 + Math.random() * 2500,
+            valueSegment: ['high', 'medium', 'low'][Math.floor(Math.random() * 3)]
+          })),
+          recommendations: [
+            { title: 'Implement VIP Program', description: 'Create exclusive benefits for high-value customers', priority: 'high', timeline: '2-4 weeks' },
+            { title: 'Personalized Marketing', description: 'Develop targeted campaigns based on CLV segments', priority: 'medium', timeline: '4-6 weeks' },
+            { title: 'Retention Campaigns', description: 'Focus on customers with declining CLV trends', priority: 'high', timeline: '1-2 weeks' },
+            { title: 'Upselling Strategy', description: 'Identify opportunities to increase customer value', priority: 'medium', timeline: '3-5 weeks' },
+            { title: 'Customer Success Program', description: 'Proactive support for high-potential customers', priority: 'medium', timeline: '6-8 weeks' },
+            { title: 'Loyalty Rewards', description: 'Implement points-based reward system', priority: 'low', timeline: '8-12 weeks' }
+          ]
         });
         
         setCustomerInsights({
@@ -404,7 +522,7 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
                       <div className="space-y-2">
                         <h4 className="text-sm font-medium">Recommended Strategies</h4>
                         <ul className="text-xs text-muted-foreground space-y-1">
-                          {segment.strategies.slice(0, 3).map((strategy, idx) => (
+                          {(segment.strategies || []).slice(0, 3).map((strategy, idx) => (
                             <li key={idx} className="flex items-center">
                               <Zap className="h-3 w-3 mr-1 text-yellow-500" />
                               {strategy}
@@ -529,7 +647,7 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
 
         {/* Churn Risk Tab */}
         <TabsContent value="churn" className="space-y-4">
-          {churnAnalysis && (
+          {churnAnalysis && churnAnalysis.summary && (
             <>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <Card>
@@ -538,7 +656,7 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
                       <AlertTriangle className="h-8 w-8 text-red-600" />
                       <div className="ml-4">
                         <p className="text-sm font-medium text-muted-foreground">High Risk</p>
-                        <p className="text-2xl font-bold text-red-600">{churnAnalysis.summary.highRisk}</p>
+                        <p className="text-2xl font-bold text-red-600">{churnAnalysis.summary?.highRisk || 0}</p>
                       </div>
                     </div>
                   </CardContent>
@@ -550,7 +668,7 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
                       <Shield className="h-8 w-8 text-yellow-600" />
                       <div className="ml-4">
                         <p className="text-sm font-medium text-muted-foreground">Medium Risk</p>
-                        <p className="text-2xl font-bold text-yellow-600">{churnAnalysis.summary.mediumRisk}</p>
+                        <p className="text-2xl font-bold text-yellow-600">{churnAnalysis.summary?.mediumRisk || 0}</p>
                       </div>
                     </div>
                   </CardContent>
@@ -562,7 +680,7 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
                       <Heart className="h-8 w-8 text-green-600" />
                       <div className="ml-4">
                         <p className="text-sm font-medium text-muted-foreground">Low Risk</p>
-                        <p className="text-2xl font-bold text-green-600">{churnAnalysis.summary.lowRisk}</p>
+                        <p className="text-2xl font-bold text-green-600">{churnAnalysis.summary?.lowRisk || 0}</p>
                       </div>
                     </div>
                   </CardContent>
@@ -580,9 +698,9 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
                       <RechartsPieChart>
                         <Pie
                           data={[
-                            { name: 'High Risk', value: churnAnalysis.summary.highRisk, color: riskColors.high },
-                            { name: 'Medium Risk', value: churnAnalysis.summary.mediumRisk, color: riskColors.medium },
-                            { name: 'Low Risk', value: churnAnalysis.summary.lowRisk, color: riskColors.low }
+                            { name: 'High Risk', value: churnAnalysis.summary?.highRisk || 0, color: riskColors.high },
+                            { name: 'Medium Risk', value: churnAnalysis.summary?.mediumRisk || 0, color: riskColors.medium },
+                            { name: 'Low Risk', value: churnAnalysis.summary?.lowRisk || 0, color: riskColors.low }
                           ]}
                           cx="50%"
                           cy="50%"
@@ -607,7 +725,7 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
                   </CardHeader>
                   <CardContent>
                     <div className="space-y-3 max-h-80 overflow-y-auto">
-                      {churnAnalysis.churnRisks
+                      {(churnAnalysis.churnRisks || [])
                         .filter(customer => customer.riskLevel === 'high')
                         .slice(0, 10)
                         .map((customer) => (
@@ -635,7 +753,7 @@ const CustomerSegmentation = ({ customerData = [], transactionData = [] }) => {
                 </CardHeader>
                 <CardContent>
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                    {churnAnalysis.recommendations.slice(0, 6).map((rec, index) => (
+                    {(churnAnalysis.recommendations || []).slice(0, 6).map((rec, index) => (
                       <div key={index} className="p-4 border rounded-lg">
                         <h4 className="font-medium mb-2">{rec.title}</h4>
                         <p className="text-sm text-muted-foreground mb-3">{rec.description}</p>

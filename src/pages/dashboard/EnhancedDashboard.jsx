@@ -23,7 +23,8 @@ import {
   Info,
   Sparkles,
   Brain,
-  ExternalLink
+  ExternalLink,
+  Cpu
 } from 'lucide-react';
 import DashboardLayout from '../../components/DashboardLayout';
 import EnhancedKPICard from '../../components/dashboard/EnhancedKPICard';
@@ -32,9 +33,11 @@ import CustomerAnalytics from '../../components/dashboard/CustomerAnalytics';
 import ConversionFunnel from '../../components/dashboard/ConversionFunnel';
 import TopProducts from '../../components/dashboard/TopProducts';
 import LiveActivityFeed from '../../components/dashboard/LiveActivityFeed';
+import TensorFlowPredictor from '../../components/ai/TensorFlowPredictor';
 import { useAuth } from '../../context/AuthContext';
 import { useDashboard } from '../../context/DashboardContext';
 import { useDataValidation } from '../../hooks/useDataValidation';
+import { enhancedAIService } from '../../services/ai/enhancedAIService';
 import performanceMonitor from '../../services/performanceMonitor';
 import dataValidation from '../../services/dataValidation';
 import errorHandler from '../../utils/errorHandler';
@@ -48,6 +51,8 @@ const EnhancedDashboard = () => {
   const [dataQualityScore, setDataQualityScore] = useState(95);
   const [lastRefresh, setLastRefresh] = useState(new Date());
   const [showTooltip, setShowTooltip] = useState(false);
+  const [aiModelStatus, setAiModelStatus] = useState(null);
+  const [showTensorFlowPredictor, setShowTensorFlowPredictor] = useState(true);
 
   // Data validation for each KPI (memoized to prevent infinite re-renders)
   const revenueData = useMemo(() => ({ revenue: liveData.revenue }), [liveData.revenue]);
@@ -58,6 +63,31 @@ const EnhancedDashboard = () => {
   const customersValidation = useDataValidation(customersData, 'customers');
   const conversionValidation = useDataValidation(conversionData, 'conversionRate');
 
+  // Generate mock revenue time series data for TensorFlow.js
+  const revenueTimeSeriesData = useMemo(() => {
+    const data = [];
+    const baseRevenue = 50000;
+    const today = new Date();
+    
+    for (let i = 90; i >= 0; i--) {
+      const date = new Date(today);
+      date.setDate(date.getDate() - i);
+      
+      // Generate realistic revenue data with trends and seasonality
+      const trend = (90 - i) * 100; // Upward trend
+      const seasonality = Math.sin((i / 7) * Math.PI) * 5000; // Weekly seasonality
+      const noise = (Math.random() - 0.5) * 8000; // Random variation
+      const value = Math.max(0, baseRevenue + trend + seasonality + noise);
+      
+      data.push({
+        date: date.toISOString().split('T')[0],
+        value: Math.round(value)
+      });
+    }
+    
+    return data;
+  }, []);
+
   // Performance monitoring
   useEffect(() => {
     const startTime = performanceMonitor.startTiming('dashboard-render');
@@ -65,6 +95,23 @@ const EnhancedDashboard = () => {
     return () => {
       performanceMonitor.endTiming('dashboard-render', startTime);
     };
+  }, []);
+
+  // Check AI model status
+  useEffect(() => {
+    const checkAIModelStatus = async () => {
+      try {
+        const status = await enhancedAIService.getModelStatus();
+        setAiModelStatus(status);
+      } catch (error) {
+        console.warn('Failed to get AI model status:', error);
+      }
+    };
+
+    checkAIModelStatus();
+    const interval = setInterval(checkAIModelStatus, 30000); // Check every 30 seconds
+    
+    return () => clearInterval(interval);
   }, []);
 
   const updateDataQualityScore = useCallback(() => {
@@ -102,6 +149,11 @@ const EnhancedDashboard = () => {
       performanceMonitor.endTiming('export-data', startTime);
       toast.success('Export completed successfully');
     }, 2000);
+  }, []);
+
+  const handlePredictionUpdate = useCallback((prediction) => {
+    console.log('TensorFlow.js prediction received:', prediction);
+    toast.success(`New ML forecast generated with ${(prediction.confidence * 100).toFixed(1)}% confidence`);
   }, []);
 
   const timeframes = [
@@ -667,6 +719,93 @@ const EnhancedDashboard = () => {
               </div>
             </motion.div>
           </div>
+
+          {/* TensorFlow.js ML Predictor - Full Width */}
+          {showTensorFlowPredictor && (
+            <div className="lg:col-span-12">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 1.4 }}
+                className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 overflow-hidden hover:shadow-lg transition-all duration-300 h-full"
+              >
+                <div className="p-6 border-b border-gray-200 dark:border-gray-700 bg-gradient-to-r from-gray-50 to-white dark:from-gray-800 dark:to-gray-750">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center">
+                      <div className="bg-gradient-to-r from-purple-500 to-indigo-500 p-2 rounded-lg mr-3 shadow-md">
+                        <Cpu className="h-5 w-5 text-white" />
+                      </div>
+                      <div>
+                        <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
+                          TensorFlow.js ML Predictions
+                        </h3>
+                        <p className="text-sm text-gray-600 dark:text-gray-400">
+                          Real-time machine learning forecasting with LSTM models
+                        </p>
+                      </div>
+                    </div>
+                    <div className="flex items-center space-x-2">
+                      {aiModelStatus && (
+                        <div className={`px-2 py-1 rounded-full text-xs font-medium ${
+                          aiModelStatus.status === 'ready' 
+                            ? 'bg-green-100 text-green-800 dark:bg-green-900/20 dark:text-green-300'
+                            : 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900/20 dark:text-yellow-300'
+                        }`}>
+                          {aiModelStatus.status === 'ready' ? 'ML Ready' : 'Loading...'}
+                        </div>
+                      )}
+                      <button
+                        onClick={() => setShowTensorFlowPredictor(false)}
+                        className="p-2 text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700"
+                        title="Hide ML Predictor"
+                      >
+                        <Eye className="h-4 w-4" />
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div className="p-6">
+                  <TensorFlowPredictor 
+                    revenueData={revenueTimeSeriesData}
+                    onPredictionUpdate={handlePredictionUpdate}
+                  />
+                </div>
+              </motion.div>
+            </div>
+          )}
+
+          {/* Show TensorFlow Predictor Button when hidden */}
+          {!showTensorFlowPredictor && (
+            <div className="lg:col-span-12">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 1.4 }}
+                className="bg-gradient-to-r from-purple-50 to-indigo-50 dark:from-purple-900/20 dark:to-indigo-900/20 rounded-xl border-2 border-dashed border-purple-300 dark:border-purple-700 p-8 text-center hover:shadow-lg transition-all duration-300"
+              >
+                <div className="flex flex-col items-center space-y-4">
+                  <div className="bg-gradient-to-r from-purple-500 to-indigo-500 p-3 rounded-xl shadow-lg">
+                    <Cpu className="h-8 w-8 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
+                      TensorFlow.js ML Predictions
+                    </h3>
+                    <p className="text-gray-600 dark:text-gray-400 mb-4">
+                      Enable real-time machine learning forecasting with LSTM models
+                    </p>
+                    <button
+                      onClick={() => setShowTensorFlowPredictor(true)}
+                      className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-medium rounded-lg hover:from-purple-600 hover:to-indigo-600 transition-all duration-300 shadow-lg hover:shadow-xl"
+                    >
+                      <Brain className="h-5 w-5 mr-2" />
+                      Enable ML Predictions
+                    </button>
+                  </div>
+                </div>
+              </motion.div>
+            </div>
+          )}
         </div>
 
         {/* Added spacing after widgets section */}

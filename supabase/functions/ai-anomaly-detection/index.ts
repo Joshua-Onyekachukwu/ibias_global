@@ -4,10 +4,11 @@ import { corsHeaders } from '../_shared/cors.ts'
 import { authenticateUser } from '../_shared/auth.ts'
 import { handleError } from '../_shared/error-handler.ts'
 import { rateLimiter } from '../_shared/rate-limiter.ts'
+import { MLAnomalyDetector } from '../_shared/ml-anomaly-detection.ts'
 
 /**
- * AI Anomaly Detection Edge Function
- * Detects anomalies in business metrics and generates alerts
+ * Enhanced AI Anomaly Detection Edge Function
+ * Detects anomalies using ML models with Hugging Face integration
  */
 
 interface AnomalyDetectionRequest {
@@ -84,16 +85,27 @@ serve(async (req) => {
       alertThreshold = 0.15
     } = body
 
-    // Initialize AI Orchestrator
-    const { AIOrchestrator } = await import('../_shared/ai-orchestrator.ts')
-    const orchestrator = new AIOrchestrator(supabaseClient)
+    // Initialize ML Anomaly Detector
+    const mlDetector = new MLAnomalyDetector()
 
-    // Fetch business data
-    const businessData = await orchestrator.fetchBusinessData()
+    // Fetch business data from Supabase
+    const { data: orders } = await supabaseClient
+      .from('orders')
+      .select('*')
+      .eq('user_id', user.id)
+      .order('created_at', { ascending: false })
+      .limit(1000)
 
-    // Perform anomaly detection
-    const anomalyResults = await detectAnomalies(
-      businessData,
+    const { data: businessMetrics } = await supabaseClient
+      .from('business_metrics')
+      .select('*')
+      .eq('user_id', user.id)
+      .order('date', { ascending: false })
+      .limit(365)
+
+    // Perform ML-based anomaly detection
+    const anomalyResults = await mlDetector.detectAnomalies(
+      { orders: orders || [], businessMetrics: businessMetrics || [] },
       {
         metrics,
         timeframe,
@@ -103,7 +115,7 @@ serve(async (req) => {
       }
     )
 
-    // Store anomaly detection results
+    // Store ML anomaly detection results
     const { data: anomalyRecord, error: insertError } = await supabaseClient
       .from('anomaly_detections')
       .insert({
@@ -111,8 +123,8 @@ serve(async (req) => {
         metrics: metrics,
         timeframe: timeframe,
         sensitivity: sensitivity,
-        alerts_count: anomalyResults.alerts.length,
-        critical_alerts_count: anomalyResults.alerts.filter(a => a.severity === 'critical').length,
+        alerts_count: anomalyResults.anomalies?.length || 0,
+        critical_alerts_count: anomalyResults.anomalies?.filter(a => a.severity === 'critical').length || 0,
         results: anomalyResults,
         created_at: new Date().toISOString()
       })
@@ -123,20 +135,20 @@ serve(async (req) => {
       console.error('Error storing anomaly detection:', insertError)
     }
 
-    // Log the request for AI learning
+    // Log the ML request for AI learning
     await supabaseClient
       .from('ai_learning_log_enhanced')
       .insert({
         user_id: user.id,
-        request_type: 'anomaly_detection',
+        request_type: 'ml_anomaly_detection',
         input_data: { metrics, timeframe, sensitivity },
         output_data: {
-          alerts_count: anomalyResults.alerts.length,
-          critical_alerts: anomalyResults.alerts.filter(a => a.severity === 'critical').length
+          alerts_count: anomalyResults.anomalies?.length || 0,
+          critical_alerts: anomalyResults.anomalies?.filter(a => a.severity === 'critical').length || 0
         },
-        model_version: anomalyResults.modelMetadata.modelVersion,
-        confidence_score: anomalyResults.overallConfidence,
-        processing_time_ms: Date.now() - new Date(anomalyResults.generatedAt).getTime(),
+        model_version: anomalyResults.metadata?.modelVersion || 'ml-anomaly-v1',
+        confidence_score: anomalyResults.summary?.overallConfidence || 0,
+        processing_time_ms: anomalyResults.metadata?.processingTime || 0,
         created_at: new Date().toISOString()
       })
 
@@ -156,118 +168,3 @@ serve(async (req) => {
     return handleError(error, 'AI Anomaly Detection')
   }
 })
-
-/**
- * Detect anomalies in business data
- */
-async function detectAnomalies(businessData: any, options: any) {
-  try {
-    // Import anomaly detection system
-    const { AnomalyDetectionSystem } = await import('../../../src/services/ai/anomalyDetection.js')
-    const anomalySystem = new AnomalyDetectionSystem()
-    
-    // Configure detection options
-    const detectionOptions = {
-      metrics: options.metrics,
-      timeframe: options.timeframe,
-      sensitivity: options.sensitivity,
-      includeForecasting: options.includeForecasting,
-      alertThreshold: options.alertThreshold,
-      includeRecommendations: true
-    }
-    
-    // Perform anomaly detection
-    const results = await anomalySystem.detectAnomalies(businessData, detectionOptions)
-    
-    return {
-      alerts: results.alerts,
-      trends: results.trends,
-      forecasts: results.forecasts || [],
-      recommendations: results.recommendations,
-      summary: {
-        totalAnomalies: results.alerts.length,
-        criticalAnomalies: results.alerts.filter((a: any) => a.severity === 'critical').length,
-        highAnomalies: results.alerts.filter((a: any) => a.severity === 'high').length,
-        mediumAnomalies: results.alerts.filter((a: any) => a.severity === 'medium').length,
-        lowAnomalies: results.alerts.filter((a: any) => a.severity === 'low').length
-      },
-      overallConfidence: results.overallConfidence,
-      generatedAt: new Date().toISOString(),
-      modelMetadata: {
-        modelId: results.modelMetadata.modelId,
-        modelVersion: results.modelMetadata.modelVersion,
-        detectionMethods: results.modelMetadata.detectionMethods
-      }
-    }
-  } catch (error) {
-    console.error('Anomaly detection failed:', error)
-    
-    // Fallback to simple anomaly detection
-    return generateFallbackAnomalies(businessData, options)
-  }
-}
-
-/**
- * Fallback anomaly detection
- */
-function generateFallbackAnomalies(businessData: any, options: any) {
-  const alerts: AnomalyAlert[] = []
-  const { orders = [], dailyMetrics = [] } = businessData
-  
-  // Simple revenue anomaly check
-  if (orders.length > 0) {
-    const recentOrders = orders.slice(-7) // Last 7 orders
-    const totalRevenue = recentOrders.reduce((sum: number, order: any) => 
-      sum + parseFloat(order.total_amount || 0), 0
-    )
-    const avgRevenue = totalRevenue / recentOrders.length
-    
-    // Check if current revenue is significantly different
-    if (avgRevenue < 100) { // Arbitrary threshold
-      alerts.push({
-        id: `anomaly-revenue-${Date.now()}`,
-        metric: 'revenue',
-        type: 'threshold',
-        severity: 'medium',
-        value: avgRevenue,
-        expectedValue: 150,
-        deviation: -33.3,
-        timestamp: new Date().toISOString(),
-        description: 'Recent revenue is below expected levels',
-        recommendations: [
-          'Review recent marketing campaigns',
-          'Check for seasonal patterns',
-          'Analyze customer feedback'
-        ]
-      })
-    }
-  }
-  
-  return {
-    alerts,
-    trends: [],
-    forecasts: [],
-    recommendations: [
-      {
-        type: 'monitoring',
-        title: 'Set up automated monitoring',
-        description: 'Implement regular anomaly detection to catch issues early',
-        priority: 'medium'
-      }
-    ],
-    summary: {
-      totalAnomalies: alerts.length,
-      criticalAnomalies: 0,
-      highAnomalies: 0,
-      mediumAnomalies: alerts.filter(a => a.severity === 'medium').length,
-      lowAnomalies: alerts.filter(a => a.severity === 'low').length
-    },
-    overallConfidence: 0.6,
-    generatedAt: new Date().toISOString(),
-    modelMetadata: {
-      modelId: 'anomaly-detection-fallback',
-      modelVersion: '1.0.0',
-      detectionMethods: ['threshold']
-    }
-  }
-}

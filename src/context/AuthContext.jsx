@@ -36,25 +36,56 @@ export const AuthProvider = ({ children }) => {
       }
 
       // Fetch from Supabase if not in cache
-      const { data: profileData, error } = await supabase
-        .from('user_profiles')
-        .select('*')
-        .eq('user_id', uid)
-        .single();
+      console.log('AuthContext: Querying user_profiles table for id:', uid);
+      
+      let profileData = null;
+      let error = null;
+      
+      try {
+        // Add timeout to prevent hanging
+        const queryPromise = supabase
+          .from('user_profiles')
+          .select('*')
+          .eq('id', uid)
+          .single();
+        
+        const timeoutPromise = new Promise((_, reject) => 
+          setTimeout(() => reject(new Error('Profile query timeout')), 5000)
+        );
+        
+        const result = await Promise.race([queryPromise, timeoutPromise]);
+        profileData = result.data;
+        error = result.error;
+        
+        console.log('AuthContext: Profile query result:', { profileData, error });
+      } catch (timeoutError) {
+        console.warn('AuthContext: Profile query timed out or failed:', timeoutError);
+        error = timeoutError;
+      }
       
       if (error && error.code !== 'PGRST116') { // PGRST116 = no rows returned
         console.warn('AuthContext: Error fetching profile, will create default:', error);
         // Create a default profile if fetch fails
         const defaultProfile = {
-          user_id: uid,
-          email: '',
-          full_name: '',
-          company_name: '',
-          industry: '',
-          subscription_tier: 'free',
+          id: uid,
+          full_name: user?.user_metadata?.full_name || user?.email?.split('@')[0] || 'User',
+          job_title: '',
+          role: 'user',
           onboarding_completed: true, // Allow access to dashboard even without profile
-          created_at: new Date().toISOString(),
-          updated_at: new Date().toISOString()
+          preferences: {
+            theme: 'system',
+            ai_settings: {
+              temperature: 0.7,
+              preferred_model: 'gpt-4',
+              max_recommendations: 10
+            },
+            notifications: {
+              push: true,
+              email: true,
+              ai_insights: true,
+              weekly_summary: true
+            }
+          }
         };
         setUserProfile(defaultProfile);
         performanceMonitor.endTiming('fetch-user-profile', startTime);
@@ -75,15 +106,25 @@ export const AuthProvider = ({ children }) => {
       console.log('AuthContext: No profile found, creating default');
       // Create default profile if none exists
       const defaultProfile = {
-        user_id: uid,
-        email: '',
-        full_name: '',
-        company_name: '',
-        industry: '',
-        subscription_tier: 'free',
+        id: uid,
+        full_name: user?.user_metadata?.full_name || user?.email?.split('@')[0] || 'User',
+        job_title: '',
+        role: 'user',
         onboarding_completed: true, // Allow access to dashboard
-        created_at: new Date().toISOString(),
-        updated_at: new Date().toISOString()
+        preferences: {
+          theme: 'system',
+          ai_settings: {
+            temperature: 0.7,
+            preferred_model: 'gpt-4',
+            max_recommendations: 10
+          },
+          notifications: {
+            push: true,
+            email: true,
+            ai_insights: true,
+            weekly_summary: true
+          }
+        }
       };
       setUserProfile(defaultProfile);
       
@@ -194,15 +235,11 @@ export const AuthProvider = ({ children }) => {
     const startTime = performanceMonitor.startTiming('create-user-profile');
     try {
       const userProfile = {
-        user_id: user.id,
-        email: user.email,
+        id: user.id,
         full_name: user.user_metadata?.full_name || additionalData.displayName || '',
-        company_name: additionalData.company_name || '',
-        industry: additionalData.industry || '',
-        subscription_tier: 'free',
+        job_title: additionalData.job_title || '',
+        role: 'user',
         onboarding_completed: false,
-        created_at: new Date().toISOString(),
-        updated_at: new Date().toISOString(),
         ...additionalData
       };
       
@@ -375,7 +412,7 @@ export const AuthProvider = ({ children }) => {
         const { data, error } = await supabase
           .from('user_profiles')
           .update(updatedData)
-          .eq('user_id', user.id)
+          .eq('id', user.id)
           .select()
           .single();
         

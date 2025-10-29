@@ -1,11 +1,12 @@
-// AI Revenue Forecast Edge Function
-// Generates revenue forecasts using AI models
+// Enhanced AI Revenue Forecast Edge Function
+// Generates revenue forecasts using ML models with Hugging Face integration
 
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts"
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2'
 import { corsHeaders } from '../_shared/cors.ts'
 import { validateRequest, authenticateUser } from '../_shared/auth.ts'
 import { AIOrchestrator } from '../_shared/ai-orchestrator.ts'
+import { MLRevenueForecaster } from '../_shared/ai-models-enhanced.ts'
 import { rateLimiter } from '../_shared/rate-limiter.ts'
 import { errorHandler } from '../_shared/error-handler.ts'
 
@@ -59,38 +60,61 @@ serve(async (req) => {
       modelType: { type: 'string', required: false, default: 'timesfm' }
     })
 
-    // Initialize AI Orchestrator
-    const aiOrchestrator = new AIOrchestrator(supabaseClient, user.id)
-    await aiOrchestrator.initialize()
+    // Initialize ML Revenue Forecaster
+    const mlForecaster = new MLRevenueForecaster(Deno.env.get('HUGGINGFACE_API_KEY'))
+    
+    // Fetch business data for forecasting
+    const { data: orders, error: ordersError } = await supabaseClient
+      .from('orders')
+      .select('*')
+      .eq('user_id', user.id)
+      .order('created_at', { ascending: true })
 
-    // Generate revenue forecast
-    const forecast = await aiOrchestrator.generateRevenueForecast({
-      horizon: requestData.forecastHorizon,
-      period: requestData.forecastPeriod,
-      includeSeasonality: requestData.includeSeasonality,
-      includeConfidenceIntervals: requestData.includeConfidenceIntervals,
-      historicalRange: requestData.historicalDataRange,
-      modelType: requestData.modelType
-    })
+    if (ordersError) {
+      throw new Error(`Failed to fetch orders: ${ordersError.message}`)
+    }
 
-    // Store forecast in database
+    const { data: metrics, error: metricsError } = await supabaseClient
+      .from('business_metrics')
+      .select('*')
+      .eq('user_id', user.id)
+      .order('date', { ascending: true })
+
+    // Generate ML-based revenue forecast
+    const forecast = await mlForecaster.generateAdvancedForecast(
+      { orders: orders || [], metrics: metrics || [] },
+      {
+        horizon: requestData.forecastHorizon,
+        period: requestData.forecastPeriod,
+        includeFactors: true,
+        confidenceLevel: requestData.includeConfidenceIntervals ? 0.95 : 0.8
+      }
+    )
+
+    // Store ML forecast in database
     const { data: forecastRecord, error: insertError } = await supabaseClient
       .from('revenue_forecasts')
       .insert({
         user_id: user.id,
-        model_id: forecast.modelId,
+        model_id: forecast.modelMetadata?.modelId || 'ml-forecaster-v2',
         forecast_date: new Date().toISOString().split('T')[0],
         forecast_period: requestData.forecastPeriod,
         forecast_horizon: requestData.forecastHorizon,
-        predicted_value: forecast.predictedValue,
-        confidence_interval_lower: forecast.confidenceInterval?.lower,
-        confidence_interval_upper: forecast.confidenceInterval?.upper,
-        confidence_score: forecast.confidenceScore,
-        input_data: forecast.inputData,
-        model_parameters: forecast.modelParameters,
-        seasonality_factors: forecast.seasonalityFactors,
-        trend_analysis: forecast.trendAnalysis,
-        anomaly_flags: forecast.anomalyFlags
+        predicted_value: forecast.summary?.totalForecast || 0,
+        confidence_interval_lower: forecast.predictions?.[0]?.lowerBound,
+        confidence_interval_upper: forecast.predictions?.[0]?.upperBound,
+        confidence_score: forecast.summary?.confidence || 0.5,
+        input_data: { 
+          ordersCount: orders?.length || 0,
+          metricsCount: metrics?.length || 0 
+        },
+        model_parameters: forecast.modelMetadata,
+        seasonality_factors: forecast.factors,
+        trend_analysis: {
+          avgGrowthRate: forecast.summary?.avgGrowthRate,
+          methodology: forecast.summary?.methodology
+        },
+        anomaly_flags: []
       })
       .select()
       .single()

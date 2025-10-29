@@ -1,11 +1,11 @@
-// AI Insights Edge Function
-// Generates comprehensive business insights using AI models
+// Enhanced AI Insights Edge Function
+// Generates comprehensive business insights using ML models with Hugging Face integration
 
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts"
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2'
 import { corsHeaders } from '../_shared/cors.ts'
 import { validateRequest, authenticateUser } from '../_shared/auth.ts'
-import { AIOrchestrator } from '../_shared/ai-orchestrator.ts'
+import { EnhancedAIModelManager } from '../_shared/ai-models-enhanced.ts'
 import { rateLimiter } from '../_shared/rate-limiter.ts'
 import { errorHandler } from '../_shared/error-handler.ts'
 
@@ -58,18 +58,35 @@ serve(async (req) => {
       dataFilters: { type: 'object', required: false, default: {} }
     })
 
-    // Initialize AI Orchestrator
-    const aiOrchestrator = new AIOrchestrator(supabaseClient, user.id)
-    await aiOrchestrator.initialize()
+    // Initialize Enhanced AI Model Manager
+    const aiManager = new EnhancedAIModelManager()
 
-    // Generate comprehensive insights
-    const insights = await aiOrchestrator.generateDashboardInsights({
-      timeRange: requestData.timeRange,
-      includeForecasts: requestData.includeForecasts,
-      includeSegmentation: requestData.includeSegmentation,
-      includeAnomalies: requestData.includeAnomalies,
-      filters: requestData.dataFilters
-    })
+    // Fetch business data
+    const { data: orders } = await supabaseClient
+      .from('orders')
+      .select('*')
+      .eq('user_id', user.id)
+      .order('created_at', { ascending: false })
+      .limit(1000)
+
+    const { data: businessMetrics } = await supabaseClient
+      .from('business_metrics')
+      .select('*')
+      .eq('user_id', user.id)
+      .order('date', { ascending: false })
+      .limit(365)
+
+    // Generate ML-powered insights
+    const insights = await aiManager.generateBusinessInsights(
+      { orders: orders || [], businessMetrics: businessMetrics || [] },
+      {
+        timeRange: requestData.timeRange,
+        includeForecasts: requestData.includeForecasts,
+        includeSegmentation: requestData.includeSegmentation,
+        includeAnomalies: requestData.includeAnomalies,
+        filters: requestData.dataFilters
+      }
+    )
 
     // Log the request for learning
     await supabaseClient

@@ -1,11 +1,11 @@
-// AI Customer Segmentation Edge Function
-// Generates customer segments using AI models
+// Enhanced AI Customer Segmentation Edge Function
+// Generates customer segments using ML models with Hugging Face integration
 
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts"
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2'
 import { corsHeaders } from '../_shared/cors.ts'
 import { validateRequest, authenticateUser } from '../_shared/auth.ts'
-import { AIOrchestrator } from '../_shared/ai-orchestrator.ts'
+import { MLCustomerSegmentation } from '../_shared/ai-models-enhanced.ts'
 import { rateLimiter } from '../_shared/rate-limiter.ts'
 import { errorHandler } from '../_shared/error-handler.ts'
 
@@ -59,36 +59,65 @@ serve(async (req) => {
       maxSegments: { type: 'number', required: false, default: 8 }
     })
 
-    // Initialize AI Orchestrator
-    const aiOrchestrator = new AIOrchestrator(supabaseClient, user.id)
-    await aiOrchestrator.initialize()
+    // Initialize ML Customer Segmentation
+    const mlSegmentation = new MLCustomerSegmentation(Deno.env.get('HUGGINGFACE_API_KEY'))
+    
+    // Fetch customer data for segmentation
+    const { data: customers, error: customersError } = await supabaseClient
+      .from('customers')
+      .select('*')
+      .eq('user_id', user.id)
 
-    // Generate customer segmentation
-    const segmentation = await aiOrchestrator.generateCustomerSegmentation({
-      type: requestData.segmentationType,
-      timeRange: requestData.timeRange,
-      includeChurnRisk: requestData.includeChurnRisk,
-      includeGrowthPotential: requestData.includeGrowthPotential,
-      minSegmentSize: requestData.minSegmentSize,
-      maxSegments: requestData.maxSegments
-    })
+    if (customersError) {
+      throw new Error(`Failed to fetch customers: ${customersError.message}`)
+    }
 
-    // Store segments in database
+    const { data: orders, error: ordersError } = await supabaseClient
+      .from('orders')
+      .select('*')
+      .eq('user_id', user.id)
+
+    const { data: orderItems, error: itemsError } = await supabaseClient
+      .from('order_items')
+      .select('*')
+      .in('order_id', orders?.map(o => o.id) || [])
+
+    // Generate ML-based customer segmentation
+    const segmentation = await mlSegmentation.generateMLSegmentation(
+      { 
+        customers: customers || [], 
+        orders: orders || [], 
+        orderItems: orderItems || [] 
+      },
+      {
+        segmentationType: requestData.segmentationType,
+        timeRange: requestData.timeRange,
+        includePersonalization: true,
+        maxSegments: requestData.maxSegments
+      }
+    )
+
+    // Store ML segments in database
     const segmentInserts = segmentation.segments.map(segment => ({
       user_id: user.id,
-      model_id: segmentation.modelId,
+      model_id: segmentation.metadata?.modelId || 'ml-segmentation-v2',
       segment_name: segment.name,
       segment_type: requestData.segmentationType,
       segment_description: segment.description,
-      segment_criteria: segment.criteria,
-      customer_count: segment.customerCount,
-      avg_customer_value: segment.avgCustomerValue,
-      avg_order_frequency: segment.avgOrderFrequency,
-      churn_risk_score: segment.churnRiskScore,
-      growth_potential: segment.growthPotential,
+      segment_criteria: segment.characteristics,
+      customer_count: segment.size,
+      avg_customer_value: segment.characteristics?.avgSpending || 0,
+      avg_order_frequency: segment.characteristics?.avgLoyalty || 0,
+      churn_risk_score: segment.characteristics?.avgRecency || 0,
+      growth_potential: segment.percentage || 0,
       segment_characteristics: segment.characteristics,
-      recommended_actions: segment.recommendedActions,
-      performance_metrics: segment.performanceMetrics
+      recommended_actions: segment.personalization?.recommendedActions || [],
+      performance_metrics: {
+        size: segment.size,
+        percentage: segment.percentage,
+        marketingApproach: segment.personalization?.marketingApproach,
+        retentionStrategy: segment.personalization?.retentionStrategy
+      }
     }))
 
     const { data: segmentRecords, error: insertError } = await supabaseClient

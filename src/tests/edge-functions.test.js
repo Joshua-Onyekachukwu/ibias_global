@@ -4,8 +4,8 @@
 import { createClient } from '@supabase/supabase-js'
 import { config } from 'dotenv'
 
-// Load environment variables
-config()
+// Load environment variables from .env.local
+config({ path: '.env.local' })
 
 // Test configuration - MUST use environment variables
 const SUPABASE_URL = process.env.VITE_SUPABASE_URL
